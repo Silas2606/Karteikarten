@@ -1289,6 +1289,370 @@
       "back": "Sie sind die Differenz zwischen **Normal- und Istgemeinkosten** und zeigen nur, inwieweit die in der **Vorkalkulation** (mangels aktueller Zahlen) verwendeten **Normal-Zuschlagssätze** mit den Istkosten übereinstimmen.\n\nDen Anspruch der **Kostenkontrolle erfüllen sie nicht**.",
       "topic": "Kostenstellenrechnung",
       "source": "Skript Internes ReWe (Richter), Folie 153"
+    },
+    {
+      "id": "irw-0185",
+      "front": "Welchen Vorteil bieten kalkulatorische Zinsen bei **Betriebsvergleichen**? Welche Kapitalanlage dient als Richtschnur für den Zinssatz?",
+      "back": "- Durch einen **einheitlichen** kalkulatorischen Zinssatz werden störende Zinskostenunterschiede aufgrund **unterschiedlicher Finanzstrukturen** ausgeglichen.\n- Richtschnur ist die relativ **risikolose, langfristige Anlage am Kapitalmarkt** (z.B. Effektivverzinsung von Pfandbriefen oder Kommunalobligationen).",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 78"
+    },
+    {
+      "id": "irw-0186",
+      "front": "Wie ermittelt man die Höhe der kalkulatorischen Zinsen grundsätzlich?",
+      "back": "$$\\text{kalk. Zinsen} = \\text{betriebsnotwendiges Kapital (Vermögen)} \\cdot \\text{kalk. Zinssatz}$$\n\n1. Betriebsnotwendiges Vermögen **der Art nach** ermitteln (Aktivseite der Handelsbilanz Posten für Posten prüfen)\n2. Anschließend **bewerten**",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 79"
+    },
+    {
+      "id": "irw-0187",
+      "front": "Welche Vermögensgegenstände werden bei der Ermittlung des **betriebsnotwendigen Vermögens** ausgeschieden? Nennen Sie Beispiele.",
+      "back": "Vermögensgegenstände, die in der Abrechnungsperiode …\n- **überhaupt nicht** eingesetzt sind (z.B. nicht/betriebsfremd genutzte Grundstücke, Wohnhäuser ohne Mitarbeiter)\n- **noch nicht** eingesetzt sind (z.B. Anlagen im Bau, geleistete Anzahlungen)\n- **nicht mehr** eingesetzt sind (z.B. stillgelegte Anlagen, sofern keine Reserveanlagen)",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 79"
+    },
+    {
+      "id": "irw-0188",
+      "front": "Wie wird das betriebsnotwendige Vermögen nach kostenrechnerischen Grundsätzen **bewertet**?",
+      "back": "- **Nicht abnutzbares Anlagevermögen:** Wiederbeschaffungs- oder Anschaffungspreise\n- **Abnutzbares Anlagevermögen:** kalkulatorische Restwerte (**Restwertverzinsung**) oder Hälfte der Anschaffungswerte (**Durchschnittswertverzinsung**)\n- **Umlaufvermögen:** wegen schnellen Umschlags nahe an Tageswerten → um stille Reserven erhöhte Bilanzwerte",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 80"
+    },
+    {
+      "id": "irw-0189",
+      "front": "Was ist der Unterschied zwischen **Restwert-** und **Durchschnittswertverzinsung**? Welche ist vorteilhafter?",
+      "back": "- **Restwertverzinsung:** Verzinsung des jeweiligen kalkulatorischen Restwerts → Zinsbelastung sinkt im Zeitablauf\n- **Durchschnittswertverzinsung:** Verzinsung des halben Anschaffungswerts ($\\frac{AW}{2}$)\n\nDie Durchschnittswertverzinsung führt zu einer **gleichbleibenden Zinsbelastung** und ist **einfacher** durchzuführen.",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 81"
+    },
+    {
+      "id": "irw-0190",
+      "front": "Warum verwendet man für das betriebsnotwendige Vermögen **Durchschnittswerte**, und wie werden sie ermittelt?",
+      "back": "Die Bilanz zum Abschlussstichtag ist nicht unbedingt typisch für die Abrechnungsperiode – verzinst werden soll aber das **während** der Periode eingesetzte Kapital.\n\nErmittlung durch Hinzunahme weiterer Bilanzen, je nach Abrechnungszeitraum:\n- arithmetisches Mittel aus **Jahresanfangs- und Jahresschlussbilanz**\n- oder aus (internen) **Quartals-** bzw. **Monatsbilanzen**",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 81"
+    },
+    {
+      "id": "irw-0191",
+      "front": "Warum wird ein einmal gewählter kalkulatorischer Zinssatz möglichst lange beibehalten? Beispiel?",
+      "back": "Aus Gründen der **Stetigkeit und Vergleichbarkeit**.\n\nBeispiel: Die Stahlindustrie rechnete über 15 Jahre mit konstant **6 %**, obwohl der Obligationenzins in dieser Zeit zwischen 5,5 % und 8 % schwankte.",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 81"
+    },
+    {
+      "id": "irw-0192",
+      "front": "Warum ist ein **Mischzinssatz** aus Fremdkapitalzins und entgangenem Eigenkapitalzins problematisch?",
+      "back": "Der mit den Kapitalanteilen gewichtete Mischzinssatz verstößt gegen den Grundgedanken einer **einheitlichen, von der Finanzierungsweise unabhängigen** kalkulatorischen Verzinsung.",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 81"
+    },
+    {
+      "id": "irw-0193",
+      "front": "Was ist **Abzugskapital**, und wie steht das Skript zu seinem Abzug?",
+      "back": "**Abzugskapital:** Verbindlichkeiten, die (im nicht ausgenutzten Skonto) bereits Zinsen enthalten, sowie **zinslose Kredite** (z.B. erhaltene Anzahlungen).\n\nDer Abzug vom betriebsnotwendigen Vermögen wird **abgelehnt**, weil dadurch der Grundgedanke einer finanzierungsunabhängigen Verzinsung aufgegeben wird.\n\n**Ausnahme:** Bei Kalkulation öffentlicher Aufträge nach **LSP** und bei der **Gebührenkalkulation** ist der Abzug zinsloser Anzahlungen bzw. Zuschüsse gerechtfertigt.",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 81"
+    },
+    {
+      "id": "irw-0194",
+      "front": "Übung: Wiederbeschaffungswert Anlagevermögen 800.000 €, bisherige kalk. Abschreibungen 200.000 €, stillgelegte Fabrikanlage 50.000 €, durchschnittliches Umlaufvermögen 300.000 €. Betriebsnotwendiges Kapital und kalk. Zinsen bei 8 %?",
+      "back": "**Betriebsnotwendiges Kapital:**\n$800.000 - 200.000 - 50.000 + 300.000 = \\mathbf{850.000\\ €}$\n\n**Kalk. Zinsen:** $850.000 \\cdot 8\\,\\% = \\mathbf{68.000\\ €}$\n\n*Variante Durchschnittswertverzinsung (Notiz):*\n$\\left(\\frac{800.000 - 50.000}{2} + 300.000\\right) \\cdot 8\\,\\% = 675.000 \\cdot 8\\,\\% = 54.000\\ €$",
+      "topic": "Kalkulatorische Zinsen",
+      "source": "Skript Internes ReWe (Richter), Folie 82"
+    },
+    {
+      "id": "irw-0195",
+      "front": "Was versteht man unter **Wagnis**, und welche zwei Arten werden unterschieden?",
+      "back": "**Wagnis (= Risiko):** mit unternehmerischer Tätigkeit verbundene Gefahr des **unvorhersehbaren Verbrauchs** von Wirtschaftsgütern.\n\n- **Allgemeines Unternehmerwagnis:** betrifft die Unternehmung als Ganzes\n- **Einzelwagnisse:** mit der Leistungserstellung in **einzelnen Tätigkeitsbereichen** verbundene Schadensgefahren",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 84"
+    },
+    {
+      "id": "irw-0196",
+      "front": "Warum wird das **allgemeine Unternehmerwagnis** nicht in der KLR erfasst?",
+      "back": "Es besteht v.a. in Verlusten durch nicht kostendeckende Marktpreise (oder als nicht erfasstes Restrisiko). Es ist **nicht messbar** und **im Voraus nicht bewertbar** → es wird im **Gewinn** abgegolten.",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 84"
+    },
+    {
+      "id": "irw-0197",
+      "front": "Welche drei Möglichkeiten gibt es, den Wertverbrauch aus **Einzelwagnissen** in der KLR zu berücksichtigen?",
+      "back": "1. **Versicherung:** Kosten = laufende Prämien; Schäden und Versicherungsleistungen werden kostenneutral verbucht.\n2. **Eingetretene Schäden als Kosten:** scheidet i.d.R. aus, da Schäden sprunghaft und unregelmäßig anfallen → stört Stetigkeit und Vergleichbarkeit; Wagnisse sind zudem latent immer vorhanden.\n3. **„Eigenversicherung“:** kalkulatorische Wagnisse in Höhe des voraussichtlichen, erfahrungsgemäßen Wertverbrauchs; tatsächlicher Wertverbrauch wird kostenneutral verrechnet.",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 85"
+    },
+    {
+      "id": "irw-0198",
+      "front": "Nennen Sie die **Gruppen von Einzelwagnissen** mit je einem Beispiel.",
+      "back": "- **Beständewagnis:** Schwund, Bruch, Verderb, Veralten von Lagervorräten\n- **Anlagewagnis:** Schäden an Anlagen durch Katastrophen/Unglücke; Abschreibungswagnis\n- **Mehrkostenwagnis:** Material-, Arbeits-, Konstruktionsfehler (Ausschuss, Nacharbeit)\n- **Gewährleistungswagnis:** Nacharbeiten, Ersatzlieferungen, Gutschriften aus Garantie\n- **Entwicklungswagnis:** misslungene Forschungsarbeiten und Versuche\n- **Zahlungswagnis:** Forderungsausfälle, Kulanznachlässe, Währungsverluste\n- **Sonstige:** z.B. Bergschäden, Flugzeugverluste, Geldraub",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 86"
+    },
+    {
+      "id": "irw-0199",
+      "front": "Wie wird die Höhe kalkulatorischer Wagnisse ermittelt?",
+      "back": "- Nur durch Beobachtung **ausreichend langer Zeiträume** mit vielen Schadensfällen (statistische Eintrittswahrscheinlichkeit). Langfristig sollen kalk. Wagniskosten und tatsächliche Schäden **übereinstimmen**.\n- Berechnung als **Wagnissatz** (Prozentsatz) einer Bezugsgröße, die sich möglichst proportional zur Schadenshöhe entwickelt.\n- Wagnissatz aus betrieblichen **Wagnisstatistiken** (je Wagnisart getrennt): eingetretene Verluste / Bezugsgröße, als Durchschnitt mehrerer Perioden.",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 89"
+    },
+    {
+      "id": "irw-0200",
+      "front": "Welche **Bezugsgrößen** eignen sich für das Beständewagnis, das Zahlungswagnis (Forderungsausfälle) und das Gewährleistungswagnis?",
+      "back": "- **Beständewagnis** → Lagerbestand\n- **Forderungsausfälle (Zahlungswagnis)** → Forderungsbestand\n- **Gewährleistungswagnis** → Umsatz",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 89"
+    },
+    {
+      "id": "irw-0201",
+      "front": "Über wie viele Perioden wird ein Wagnissatz gebildet, und wie lange behält man ihn bei?",
+      "back": "- Gewöhnlich **½ bis 5 Jahre** (je nach Wagnisart); Branchenwerte oder Erfahrungen von Versicherungen können den Zeitraum verkürzen.\n- Der Wagnissatz wird **längerfristig beibehalten**, periodisch überprüft und erst bei **deutlichem Tendenzwandel** angepasst.",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 89"
+    },
+    {
+      "id": "irw-0202",
+      "front": "Beispiel: Forderungsausfälle der letzten zwei Jahre 10.000 €, durchschnittlicher Forderungsbestand 500.000 €. Aktueller Forderungsbestand 80.000 €. Wie hoch ist das kalkulatorische Zahlungswagnis?",
+      "back": "Wagnissatz: $\\frac{10.000}{500.000} = 0{,}02 = 2\\,\\%$\n\nKalk. Zahlungswagnis: $80.000 \\cdot 0{,}02 = \\mathbf{1.600\\ €}$",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 90"
+    },
+    {
+      "id": "irw-0203",
+      "front": "Übung: Umsatz der letzten vier Jahre 30.000.000 €, Forderungsverluste 318.000 €. Welche kalkulatorischen Kosten sind bei 7.000.000 € Umsatz anzusetzen?",
+      "back": "Wagnissatz: $\\frac{318.000}{30.000.000} = 0{,}0106 = 1{,}06\\,\\%$\n\nKalk. Wagnis: $7.000.000 \\cdot 1{,}06\\,\\% = \\mathbf{74.200\\ €}$",
+      "topic": "Kalkulatorische Wagnisse",
+      "source": "Skript Internes ReWe (Richter), Folie 91"
+    },
+    {
+      "id": "irw-0204",
+      "front": "Was ist der **kalkulatorische Unternehmerlohn**, und warum wird er angesetzt?",
+      "back": "**Definition:** Gegenwert für den Verbrauch der Arbeitskraft, die ein Unternehmer im eigenen (Einzel-)Betrieb oder als Gesellschafter einer **Personengesellschaft** einsetzt.\n\n**Begründung:**\n- In Einzel-/Personengesellschaften wird die Tätigkeit handelsrechtlich nur **im Gewinn** abgegolten (anders als Vorstandsbezüge in Kapitalgesellschaften = Personalkosten).\n- Sie ist aber leistungsbezogener Güterverzehr → **Kosten**, unabhängig davon, ob tatsächlich ein Entgelt gezahlt wird.\n- **Opportunitätskosten:** Der Unternehmer könnte seine Arbeitskraft anderweitig gegen Entgelt einsetzen.",
+      "topic": "Kalkulatorischer Unternehmerlohn",
+      "source": "Skript Internes ReWe (Richter), Folie 92"
+    },
+    {
+      "id": "irw-0205",
+      "front": "Warum ist die Höhe des kalkulatorischen Unternehmerlohns schwer zu bestimmen? Welche Formeln wurden versucht?",
+      "back": "Es gibt **keine praktikablen Maßstäbe** für die Unternehmerleistung; die Angemessenheit lässt sich nur am **Durchschnitt** der Entgelte für gleichartige Leistungen beurteilen.\n\n- **„Seifenformel“:** $UL_j = 18 \\cdot \\sqrt{U_j}$ (U = Umsatz) – stark kritisiert\n- **Weiterentwicklung:** $UL_m = G_m + 2 \\cdot \\sqrt{W_j}$ (G = Spitzenfacharbeiterlohn, W = Wertschöpfung, m = Monat, j = Jahr)",
+      "topic": "Kalkulatorischer Unternehmerlohn",
+      "source": "Skript Internes ReWe (Richter), Folie 93"
+    },
+    {
+      "id": "irw-0206",
+      "front": "Wie wird der kalkulatorische Unternehmerlohn in der Praxis bestimmt, und warum ist das Thema auch steuerlich relevant?",
+      "back": "Formeln lösen das Grundproblem nicht (qualitative Leistung objektiv bewerten). Man geht daher von **Gehältern vergleichbarer Betriebe** aus, die dort im Durchschnitt für diese Unternehmertätigkeit gezahlt werden.\n\n**Steuerrecht:** Unangemessen hohe Geschäftsführergehälter reduzieren die Bemessungsgrundlage gewinnabhängiger Steuern.",
+      "topic": "Kalkulatorischer Unternehmerlohn",
+      "source": "Skript Internes ReWe (Richter), Folie 95"
+    },
+    {
+      "id": "irw-0207",
+      "front": "Wie wird die **Instandhaltung** gegliedert? (kann kommen)",
+      "back": "**Laufend:**\n- **Inspektion** – nur anschauen/prüfen\n- **Wartung** – vorbeugend\n- **Instandsetzung** – Reparatur\n\n**Gelegentlich:**\n- **Großinstandsetzung** – Überholung",
+      "topic": "Instandhaltungskosten",
+      "source": "Skript Internes ReWe (Richter), Folie 97"
+    },
+    {
+      "id": "irw-0208",
+      "front": "Welche Tätigkeiten umfassen Inspektion, Wartung, Instandsetzung und Großinstandsetzung? (kann kommen)",
+      "back": "- **Inspektion:** Prüfen von Allgemeinzustand, Funktionen, Sicherheitselementen, Verschleißteilen\n- **Wartung:** Reinigen, Justieren, Schmieren, Verschleißteilewechsel\n- **Instandsetzung:** Fehlerfeststellung, Fehlerbehebung (Reparatur)\n- **Großinstandsetzung:** grundlegende Überholung, Austausch wichtiger Komponenten, Funktionserweiterung/-verbesserung",
+      "topic": "Instandhaltungskosten",
+      "source": "Skript Internes ReWe (Richter), Folie 98"
+    },
+    {
+      "id": "irw-0209",
+      "front": "Welchen Zweck haben Inspektion und Wartung?",
+      "back": "- **Inspektion:** Feststellung und Beurteilung des **Istzustands**; bei Abweichungen über Toleranz → Wartungs- oder Instandsetzungsmaßnahmen.\n- **Wartung:** wie die Inspektion meist in festem Rhythmus.\n\nBeide haben **vorbeugenden Charakter** (Störungen vermeiden); Schadensfälle lassen sich aber nie völlig ausschließen → Reparaturen (Instandsetzung).",
+      "topic": "Instandhaltungskosten",
+      "source": "Skript Internes ReWe (Richter), Folie 99"
+    },
+    {
+      "id": "irw-0210",
+      "front": "Sind Instandhaltungskosten eine **primäre Kostenart**? Warum werden sie trotzdem gesondert geplant?",
+      "back": "**Nein.** Sie entstehen als **Personalkosten** des Instandhaltungsbereichs bzw. als **Fremdleistungskosten**; Kosten eigener Werkstätten werden als **sekundäre Kosten** nach Inanspruchnahme weiterbelastet; Betriebsstoffe, Ersatzteile, Kleinwerkzeuge sind **Materialkosten**.\n\nWegen ihrer **erheblichen Bedeutung in anlagenintensiven Betrieben** werden sie unter dem gemeinsamen Oberbegriff geplant, verrechnet und kontrolliert.",
+      "topic": "Instandhaltungskosten",
+      "source": "Skript Internes ReWe (Richter), Folie 99"
+    },
+    {
+      "id": "irw-0211",
+      "front": "Wie werden die jährlichen Instandhaltungskosten vereinfacht ermittelt? In welcher Größenordnung liegen sie?",
+      "back": "$$\\text{Jährliche Instandhaltungskosten} = WBW \\cdot \\text{Instandhaltungsfaktor}$$\n\n- Instandhaltungsfaktoren aus Katalogen der **Branchenverbände** je Anlagengruppe\n- Bei Aufspaltung in leistungsabhängigen/-unabhängigen Teil: variabler Teil nach Ausbringungsmenge bzw. Laufzeit (über Einschichtbetrieb hochrechnen)\n- Größenordnung: ca. **10–15 %** des Anschaffungs- bzw. Wiederbeschaffungswerts pro Jahr",
+      "topic": "Instandhaltungskosten",
+      "source": "Skript Internes ReWe (Richter), Folie 100"
+    },
+    {
+      "id": "irw-0212",
+      "front": "Auf welche zwei Arten können Reparatur- und Instandhaltungskosten **verrechnet** werden?",
+      "back": "1. **Kleinere Arbeiten** (z.B. bis 500 €) und nicht aktivierte: sofort als primäre Kosten (mit Kostenstellennummer) bzw. monatlich als sekundäre Kosten (ILV) auf die empfangenden Kostenstellen.\n2. **Größere Arbeiten** (z.B. über 500 €) und aktivierte: zunächst auf **interne Aufträge** (ggf. Ausgliederungsstellen).\n   - für die Aktivierung unverzichtbar\n   - Gesamtkosten einer mehrperiodigen Maßnahme werden sichtbar\n   - Verteilung in Monatsraten vermeidet punktuelle Belastungen",
+      "topic": "Instandhaltungskosten",
+      "source": "Skript Internes ReWe (Richter), Folie 101"
+    },
+    {
+      "id": "irw-0213",
+      "front": "Übung: Geben Sie geeignete **Schlüsselgrößen** für folgende Kostenstellengemeinkosten an: Strom, Gehälter, Grundstückskosten, Versicherungen, Kfz-Kosten.",
+      "back": "- **Strom** → verbrauchte kWh (Zähler) bzw. installierte kW\n- **Gehälter** → Kopfzahlen / Gehaltslisten der Kostenstellen\n- **Grundstückskosten** → genutzte Fläche (m²)\n- **Versicherungen** → versicherte Werte (bzw. Kopfzahlen bei Unfallversicherung)\n- **Kfz-Kosten** → gefahrene km",
+      "topic": "Kostenstellenrechnung",
+      "source": "Skript Internes ReWe (Richter), Folie 159"
+    },
+    {
+      "id": "irw-0214",
+      "front": "Übungsaufgabe BAB: Nach welchen Schlüsseln werden die Sozialkosten, die Unfall- und die Feuerversicherung verteilt, und wie werden die Vorkostenstellen umgelegt?",
+      "back": "**Verteilung primärer Gemeinkosten:**\n- **Sozialkosten** → Summe aus Fertigungslöhnen, Gemeinkostenlöhnen und Gehältern\n- **Fremdstrom** → zunächst ganz auf die Kraftzentrale\n- **Unfallversicherung** (40 %) → nach Köpfen; **Feuerversicherung** (60 %) → nach anteiligen Versicherungswerten\n\n**Umlage der Vorkostenstellen:**\n- Grundstücke und Gebäude → genutzte Fläche\n- Kraftwerk/Strom → Stromverbrauch\n- Lohnbüro → Kopfzahlen\n- Arbeitsbüro → 50 : 50 auf die Fertigungshauptstellen A und B\n\n**Zuschlagsbasen:** Fertigung → Fertigungslöhne, Material → Fertigungsmaterial, VuV → Herstellkosten",
+      "topic": "Kostenstellenrechnung",
+      "source": "Skript Internes ReWe (Richter), Folie 155"
+    },
+    {
+      "id": "irw-0215",
+      "front": "Übung direkte Verrechnung: Primärkosten K1 = 1.000, K2 = 800, K3 = 500, K4 = 10.000, K5 = 7.000, K6 = 11.000 €. K1 liefert je 1/2 an K5 und K6, K2 1/4 an K5 und 3/4 an K6, K3 4/5 an K5 und 1/5 an K6. Endkosten? Wie heißen K1–K3 und K4–K6?",
+      "back": "**Verrechnung:**\n- K1 → K5 und K6: je 1/2 von 1.000 = je **500**\n- K2 → K5: 1/4 von 800 = **200**; K2 → K6: 3/4 = **600**\n- K3 → K5: 4/5 von 500 = **400**; K3 → K6: 1/5 = **100**\n\n**Endkosten:** K1–K3 = 0; **K4 = 10.000**; **K5** = 7.000 + 500 + 200 + 400 = **8.100**; **K6** = 11.000 + 500 + 600 + 100 = **12.200** (Summe 30.300)\n\nK1–K3 = **Vorkostenstellen**, K4–K6 = **Endkostenstellen**",
+      "topic": "Innerbetriebliche Leistungsverrechnung",
+      "source": "Skript Internes ReWe (Richter), Folie 160"
+    },
+    {
+      "id": "irw-0216",
+      "front": "Simultane Verrechnung (Beispiel Folie 146/147): Die Gesamtkosten betragen k4 = 14.491,36, k5 = 11.229,01, k6 = 13.898,27 €. K4 gibt 1/5 an K6, K5 gibt 1/5 an K3, K6 gibt 1/4 an K4 ab. Wie hoch sind die Endkosten von K4, K5, K6?",
+      "back": "$E_j = d_j \\cdot k_j$ mit $d_j = 1 - $ Summe der abgegebenen Anteile:\n\n- $E_4 = \\frac{4}{5} \\cdot 14.491{,}36 = \\mathbf{11.593{,}09}$\n- $E_5 = \\frac{4}{5} \\cdot 11.229{,}01 = \\mathbf{8.983{,}21}$\n- $E_6 = \\frac{3}{4} \\cdot 13.898{,}27 = \\mathbf{10.423{,}70}$\n\nSumme = 31.000 € = Summe der Primärkosten (reine Umverteilung); Endkosten K1–K3 = 0.",
+      "topic": "Innerbetriebliche Leistungsverrechnung",
+      "source": "Skript Internes ReWe (Richter), Folie 147"
+    },
+    {
+      "id": "irw-0217",
+      "front": "Was ist die **Kostenträgerstückrechnung**, und warum ist der Begriff „Kalkulation“ umfassender?",
+      "back": "Ermittlung der Kosten der (mengenmäßigen) **Leistungseinheit** – diese ist nur selten ein „Stück“.\n\n- „Kostenträgereinheitsrechnung“ wäre treffender.\n- „**Kalkulation**“ ist umfassender: jedes Kalkulationsobjekt kann einbezogen werden.\n- „Selbstkostenrechnung“ ist einseitig, da auch nur Teile der Selbstkosten (z.B. Herstellkosten) kalkuliert werden können.",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 173"
+    },
+    {
+      "id": "irw-0218",
+      "front": "Folgt die Kostenträgerstückrechnung der Kostenträgerzeitrechnung?",
+      "back": "**Nein.** Die Kostenträger**zeit**rechnung benötigt Informationen aus der Stückrechnung:\n- **GKV:** Herstellkosten der Bestandsveränderungen\n- **UKV:** Selbstkosten der abgesetzten Leistungen\n\nAuch die Herstellkosten innerbetrieblicher Leistungen gehören bereits zur Kostenträgerstückrechnung.",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 173"
+    },
+    {
+      "id": "irw-0219",
+      "front": "Welche vier **Aufgaben der Kalkulation** gibt es im Unternehmen?",
+      "back": "1. **Preispolitik** (Preisgrenzen, Selbstkostenerstattungspreise bei öffentlichen Aufträgen)\n2. **Erfolgsermittlung und -kontrolle** (Selbstkosten der abgesetzten Erzeugnisse, Nachkalkulation)\n3. **Bewertung** von Beständen und innerbetrieblichen Leistungen (intern und extern, z.B. Handels-/Steuerbilanz; Eigenfertigung vs. Fremdbezug)\n4. **Optimierungsrechnungen** (z.B. variable Kosten pro Stück, Deckungsbeiträge, lineare Planung)",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 174"
+    },
+    {
+      "id": "irw-0220",
+      "front": "Inwieweit dient die (Vor-)Kalkulation der **Preisbestimmung**?",
+      "back": "- Das „Kostenpreisdenken“ ist in der Praxis verbreitet, die Literatur räumt ihm aber nur bei **Selbstkostenerstattungspreisen öffentlicher Aufträge** entscheidende Bedeutung ein.\n- Sonst liefert die Kalkulation **Preisuntergrenzen** für Preisverhandlungen; mit geplanten Solldeckungsbeiträgen lassen sich Angebotspreise ableiten.\n- Marktpreise ergeben sich aus Angebot, Nachfrage, Konkurrenz und Konjunktur – der Anbieter hat darauf meist **keinen Einfluss**.",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 175"
+    },
+    {
+      "id": "irw-0221",
+      "front": "Was ist **Target Costing**?",
+      "back": "„**Zielkostenrechnung**“: Zuerst wird aus den Marktverhältnissen der **erzielbare Marktpreis** bestimmt, dann werden **retrograd** die zulässigen Kosten abgeleitet.\n\nVon japanischen Unternehmen (Toyota, NEC, Sharp) entwickelt; Managementinstrument zur **Senkung der Gesamtkosten** eines Produkts.",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 175"
+    },
+    {
+      "id": "irw-0222",
+      "front": "Nach welchen **Kriterien** werden Kalkulationsarten unterschieden?",
+      "back": "1. **Kalkulationsverfahren:** Divisions-, Zuschlags-, Kuppelkalkulation\n2. **Leistungsumfang:** Gesamt- / Teilleistungen\n3. **Fertigungstyp:** Massen-, Sorten-, Serien-, Einzel-, Kuppelkalkulation\n4. **Verwendungszweck:** Bezugs- / Absatzkalkulation\n5. **Kalkulationszeitpunkt:** Vor-, Zwischen-, Nachkalkulation\n6. **Kostentyp:** Ist-, Normal-, Plankostenkalkulation\n7. **Kostenumfang:** Voll- / Teilkostenkalkulation\n8. **Branche:** Industrie-, Handels-, Bank-, Bau-, Exportkalkulation\n9. **Auftraggeber:** privatwirtschaftliche / öffentliche Aufträge",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 177"
+    },
+    {
+      "id": "irw-0223",
+      "front": "Welche Kalkulationen gibt es nach dem **Kalkulationszeitpunkt**? Wo ist die Nachkalkulation besonders relevant?",
+      "back": "- **Vorkalkulation**\n- **Zwischenkalkulation**\n- **Nachkalkulation** – vor allem im **Projektbereich** relevant",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 178"
+    },
+    {
+      "id": "irw-0224",
+      "front": "Hängen die Kalkulationsverfahren von Kalkulationszeitpunkt, Kostentyp und Kostenumfang ab?",
+      "back": "**Nein.** Die Verfahren selbst sind davon **unabhängig**; je nach diesen Kriterien werden lediglich **andere Kostendaten** verwendet. (Das Skript geht von der Absatz-Nachkalkulation zu vollen Istkosten aus.)",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 179"
+    },
+    {
+      "id": "irw-0225",
+      "front": "Welche drei industriellen **Kalkulationsverfahren** gibt es, und für welche Leistungen eignen sie sich?",
+      "back": "1. **Divisionskalkulation** → homogene Leistungen (bzw. kostenähnliche Sorten: Äquivalenzziffernkalkulation)\n2. **Zuschlagskalkulation** → heterogene Leistungen\n3. **Kuppelkalkulation** → Kuppelleistungen",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 180"
+    },
+    {
+      "id": "irw-0226",
+      "front": "Welche **Formen der Divisionskalkulation** gibt es?",
+      "back": "Nach drei Kriterien kombinierbar:\n- **Anwendungsbereich:** homogene Leistungen → Divisionskalkulation; kostenähnliche Leistungen (Sorten) → **Äquivalenzziffernkalkulation**\n- **Kostenunterteilung:** ohne (**summarisch**) / mit Unterteilung nach Kostenarten(-gruppen) (**differenziert**)\n- **Stufen:** **einstufig** (kumulativ) / **mehrstufig** (elektiv)\n\n→ z.B. „mehrstufige differenzierte Äquivalenzziffernkalkulation“",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 181"
+    },
+    {
+      "id": "irw-0227",
+      "front": "Welche **Formen der Zuschlagskalkulation** gibt es?",
+      "back": "Anwendungsbereich: **heterogene Leistungen**\n- **Unterteilung der Gemeinkosten:** summarisch / differenziert (nach Kostenartengruppen)\n- **Kostenstellen:** ohne Kostenstellen (kumulativ) / mit Kostenstellen (elektiv) über **Zuschlagssätze** oder **Verrechnungssätze**\n\n→ z.B. summarische Zuschlagskalkulation ohne Kostenstellen, differenzierte Verrechnungssatzkalkulation",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 182"
+    },
+    {
+      "id": "irw-0228",
+      "front": "Welche Verfahren der **Kuppelkalkulation** gibt es?",
+      "back": "- Haupt- und Nebenleistungen unterscheidbar → **Restwertrechnung**\n- nur gleichwertige Leistungen → **Verteilungsmethode**",
+      "topic": "Kalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 183"
+    },
+    {
+      "id": "irw-0229",
+      "front": "Wann ist die **einstufige Divisionskalkulation** anwendbar, und wie lautet die Formel?",
+      "back": "Bei einem nicht weiter aufgeteilten Produktionsprozess mit **homogenen Leistungen** (ggf. auch unterstellt, z.B. Maschinenstunden).\n\n$$k = \\frac{K}{x}$$\n\nk = Kosten je Leistungseinheit, K = Gesamtkosten der Periode, x = Leistungsmenge\n\nBei Absatzleistungen ergeben sich so die **Selbstkosten**.",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 184"
+    },
+    {
+      "id": "irw-0230",
+      "front": "Was unterscheidet die **summarische** von der **differenzierten** einstufigen Divisionskalkulation? Vorteil der differenzierten?",
+      "back": "- **Summarisch:** Summe der Periodenkosten / Leistungsmenge: $k = \\frac{K}{x}$\n- **Differenziert:** Kosten je Kostenart(-gruppe) getrennt dividieren und addieren: $k = \\sum_{i=1}^{n} \\frac{K_i}{x}$\n\n**Vorteil:** Die **Kostenstruktur** wird auf dem Kostenträger sichtbar (erleichtert z.B. Betriebsvergleiche).\n\nEine Kostenstellenrechnung ist für Absatzleistungen nicht nötig, sollte aber für Kostenkontrolle und innerbetriebliche Leistungen nicht entfallen.",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 185"
+    },
+    {
+      "id": "irw-0231",
+      "front": "Beispiel Hochofenwerk: 15.000 t Roheisen, Kosten 771.000 €, Gutschrift für Hochofengas 10.000 €. Kosten je Tonne? Wo wird die einstufige Divisionskalkulation typischerweise angewendet?",
+      "back": "$\\frac{771.000 - 10.000}{15.000\\ t} = \\frac{761.000}{15.000} = \\mathbf{50{,}73\\ €/t}$\n\n(Differenziert: je Kostenart, z.B. Eisenerz 10,00 €/t, Koks 33,00 €/t …; summarisch nur die Gesamtzeile.)\n\n**Anwendung:** Grundstoffindustrie – Kraftwerke, Wasserwerke, Erdgas- und Erdölgewinnung.",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 186"
+    },
+    {
+      "id": "irw-0232",
+      "front": "Wann wird die **mehrstufige Divisionskalkulation** angewendet, und wie lautet die Formel?",
+      "back": "Wenn homogene Leistungen in **aufeinanderfolgenden, kostenunterschiedlichen Stufen** mit **Lagerbestandsveränderungen** dazwischen erzeugt werden (oder Stufenleistungen unterschiedlich weiterverarbeitet werden).\n\n$$k_N = \\frac{E_{N-1} \\cdot k_{N-1} + K_N}{x_N}$$\n\n- $E_{N-1}$: in Stufe N verarbeitete Menge der Vorstufe\n- $k_{N-1}$: Kosten je Einheit der Vorstufe\n- $K_N$: Kosten der Stufe N\n- $x_N$: Leistungsmenge der Stufe N",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 188"
+    },
+    {
+      "id": "irw-0233",
+      "front": "Zweistufig: Herstellkosten 10.000 € bei 1.000 Stück Produktion, Vertriebskosten 4.000 € bei 800 Stück Absatz. Selbstkosten je Stück? Was ergäbe eine einstufige Rechnung?",
+      "back": "- Herstellkosten je Stück: $10.000 / 1.000 = 10\\ €$\n- Vertriebskosten je Stück: $4.000 / 800 = 5\\ €$\n- **Selbstkosten: 15 €/Stück**\n\nEinstufig: $14.000 / 1.000 = 14\\ €$ → **falsch**, weil Produktion und Absatz abweichen (Lagerbestandsveränderung).",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 189"
+    },
+    {
+      "id": "irw-0234",
+      "front": "Zementfabrik (klausurrelevant): I: 10.800 t Rohmaterial, 21.600 €. II: → 10.000 t Rohmehl, 25.000 €. III: 7.500 t Rohmehl → 5.000 t Klinker, 75.000 €. IV: 5.700 t Klinker + Gips → 6.000 t Zement, 30.000 €. V: 7.000 t verpackt, 14.000 €. Kosten je t auf jeder Stufe?",
+      "back": "1. $21.600 / 10.800 = \\mathbf{2{,}00\\ €/t}$\n2. $(10.800 \\cdot 2 + 25.000) / 10.000 = 46.600 / 10.000 = \\mathbf{4{,}66\\ €/t}$\n3. $(7.500 \\cdot 4{,}66 + 75.000) / 5.000 = 109.950 / 5.000 \\approx \\mathbf{22{,}00\\ €/t}$\n4. $(5.700 \\cdot 22 + 30.000) / 6.000 = 155.400 / 6.000 = \\mathbf{25{,}90\\ €/t}$\n5. $(7.000 \\cdot 25{,}90 + 14.000) / 7.000 = 195.300 / 7.000 = \\mathbf{27{,}90\\ €/t}$\n\nIn IV und V wird mehr verarbeitet als erzeugt → Differenz aus dem Lager, bewertet mit den Kosten der Periode.",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 190"
+    },
+    {
+      "id": "irw-0235",
+      "front": "Kann man die mehrstufige Divisionskalkulation verfeinern, und wann ist das sinnvoll?",
+      "back": "Ja, nach **Kostenarten oder Kostenartengruppen** (differenziert). Sinnvoll nur, wenn die Verfeinerung bei der **stufenweisen Fortrechnung beibehalten** wird und die Kostenstruktur der Stufen nicht durch die **innerbetriebliche Leistungsverrechnung verfälscht** ist.",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 192"
+    },
+    {
+      "id": "irw-0236",
+      "front": "Wann ist die **Äquivalenzziffernkalkulation** anwendbar, und was drücken Äquivalenzziffern aus?",
+      "back": "Bei Leistungen, die **nicht homogen**, aber in ihrer Kostenverursachung **ähnlich** sind (**Sorten**, z.B. gleiche Ausgangsstoffe oder ähnliche Fertigungsprozesse).\n\n- **Äquivalenzziffern** drücken das gleichbleibend unterschiedliche **Kostenverhältnis** der Leistungsarten aus.\n- Leistungsmengen × Äquivalenzziffer = **Rechnungseinheiten** (kostengleiche Mengen) → addierbar → Divisionskalkulation anwendbar.\n- Das eigentliche Problem ist das **Auffinden** verursachungsgerechter Äquivalenzziffern.",
+      "topic": "Divisionskalkulation",
+      "source": "Skript Internes ReWe (Richter), Folie 193"
     }
   ]
 }
