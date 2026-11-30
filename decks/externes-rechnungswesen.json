@@ -1016,6 +1016,321 @@
       "back": "- **über Buchwert**: Gewinn → sonstiger betrieblicher Ertrag\n- **unter Buchwert**: Verlust → sonstiger betrieblicher Aufwand (Verluste aus dem Abgang von Vermögensgegenständen)\n- **genau zum Buchwert**: **erfolgsneutral** – reiner **Aktivtausch** (Sachvermögen wird in Geldvermögen umgewandelt)",
       "topic": "Ausscheiden von Anlagegütern",
       "source": "REWE Vorlesung 5 (Lösung), Kap. 8.4"
+    },
+    {
+      "id": "erw-0146",
+      "front": "Welche drei Gruppen von Forderungen werden beim Jahresabschluss hinsichtlich ihrer Bonität unterschieden?",
+      "back": "1. **Einwandfreie Forderungen** – Zahlungseingang in voller Höhe zu erwarten\n2. **Zweifelhafte Forderungen** – Zahlungseingang unsicher, vollständiger oder teilweiser Ausfall zu erwarten\n3. **Uneinbringliche Forderungen** – Forderungsausfall steht endgültig fest",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0147",
+      "front": "Wann ist eine Forderung **zweifelhaft**? Nenne typische Anlässe.",
+      "back": "Wenn der Zahlungseingang **unsicher** ist, also ein vollständiger oder teilweiser Ausfall zu erwarten ist.\n\nTypische Anlässe:\n- Kunde zahlt **trotz Mahnung** nicht\n- über das Vermögen des Kunden wurde ein **Insolvenzverfahren beantragt oder eröffnet**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0148",
+      "front": "Wann ist eine Forderung **uneinbringlich**? Nenne typische Anlässe.",
+      "back": "Wenn der Forderungsausfall **endgültig feststeht**.\n\nTypische Anlässe:\n- Insolvenzverfahren wurde **mangels Masse eingestellt** (bzw. abgelehnt)\n- **Verjährung** der Forderung",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0149",
+      "front": "Wie werden einwandfreie, zweifelhafte und uneinbringliche Forderungen jeweils bewertet?",
+      "back": "- **einwandfrei** → mit dem **Nennwert**\n- **zweifelhaft** → mit dem **wahrscheinlichen Wert**\n- **uneinbringlich** → **voll abschreiben**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0150",
+      "front": "Wie wird eine Forderung gebucht, sobald sie **zweifelhaft** wird (z. B. Kunde meldet Insolvenz an, Forderung 11.900)?",
+      "back": "**Zweifelhafte Forderungen an Forderungen 11.900**\n\nUmbuchung des **Bruttobetrags** auf ein eigenes Konto – noch keine Erfolgswirkung, keine USt-Korrektur.",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0151",
+      "front": "Fallbeispiel: Verkauf 10.000 + USt auf Ziel am 20.6.; Kunde meldet am 20.7. Insolvenz an; am 4.10. wird das Verfahren mangels Masse abgelehnt. Bilde alle Buchungssätze.",
+      "back": "**20.6.:** Forderungen 11.900 an Umsatzerlöse 10.000, USt 1.900\n\n**20.7.:** Zweifelhafte Forderungen an Forderungen 11.900\n\n**4.10.:** Abschreibung Forderung 10.000, USt 1.900 an zweifelhafte Forderung 11.900\n\nIm G+V-Konto steht der Abschreibung (10.000, Soll) der Umsatzerlös (10.000, Haben) gegenüber.",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0152",
+      "front": "Warum wird bei einer **uneinbringlichen** Forderung nur der Nettobetrag abgeschrieben, und was passiert mit der Umsatzsteuer?",
+      "back": "Abgeschrieben wird nur der **Nettobetrag** (Aufwand), denn die USt ist kein Erlös des Unternehmens.\n\nDa das Entgelt endgültig ausfällt, wird die **Umsatzsteuer korrigiert** (USt im Soll):\n\n**Abschreibung Forderung (netto), USt an zweifelhafte Forderung (brutto)**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0153",
+      "front": "Wie wird die Einzelwertberichtigung (EWB) für eine zweifelhafte Forderung berechnet? (Beispiel: Forderung 23.800 brutto, erwarteter Ausfall 80 %)",
+      "back": "Wertberichtigt wird nur der **Nettobetrag** (USt wird erst bei endgültigem Ausfall korrigiert):\n\n$$\\text{EWB} = \\frac{\\text{Bruttoforderung}}{1{,}19} \\cdot \\text{Ausfallquote}$$\n\n23.800 / 1,19 = 20.000 × 80 % = **16.000**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0154",
+      "front": "Was für ein Konto ist das EWB- bzw. PWB-Konto?",
+      "back": "Beides sind **Passivkonten** (Wertberichtigungskonten).\n\n- Anfangsbestand und Erhöhungen stehen im **Haben**\n- Herabsetzungen und der Schlussbestand im **Soll**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0155",
+      "front": "Wovon hängt ab, ob die EWB/PWB am Jahresende **erhöht** oder **herabgesetzt** wird? Wie lauten die Buchungssätze?",
+      "back": "Vergleich **Anfangsbestand (AB)** mit dem neu ermittelten **Schlussbestand (SB)**:\n\n- **AB < SB** → Einstellung (Aufwand):\n  **Einstellung EWB an EWB** (Differenz)\n- **AB > SB** → Herabsetzung/Auflösung (Ertrag):\n  **EWB an Erträge aus der Auflösung bzw. Herabsetzung von Wertberichtigungen auf Forderungen** (Differenz)\n\nAnalog für die PWB.",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0156",
+      "front": "Fallbeispiel: Zweifelhafte Forderung 23.800 brutto, geschätzter Ausfall 80 %. AB der EWB 10.000. Wie lautet die Buchung am 31.12.?",
+      "back": "EWB neu: 23.800 / 1,19 = 20.000 × 80 % = **16.000** (SB)\n\nAB 10.000 < SB 16.000 → Erhöhung um **6.000**\n\n**Einstellung EWB an EWB 6.000**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0157",
+      "front": "Wie wird die Pauschalwertberichtigung (PWB) ermittelt (Rechenschema)?",
+      "back": "1. Gesamter Forderungsbestand (brutto) **minus** die einzelwertberichtigten (zweifelhaften) Forderungen (brutto)\n2. Ergebnis **durch 1,19** → Nettobetrag\n3. **× PWB-Satz**\n\n$$\\text{PWB-Satz} = \\frac{\\text{Forderungsverluste der letzten Jahre}}{\\text{Nettoforderungsbestände derselben Jahre}}$$",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0158",
+      "front": "Warum werden die einzelwertberichtigten Forderungen vor Berechnung der PWB vom Forderungsbestand abgezogen?",
+      "back": "Damit dieselben Forderungen nicht **doppelt** wertberichtigt werden: Für zweifelhafte Forderungen ist das Ausfallrisiko bereits über die **EWB** erfasst; die **PWB** deckt nur das allgemeine Ausfallrisiko der übrigen (einwandfreien) Forderungen ab.",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0159",
+      "front": "Aufgabe 17 a): Meier OHG (Forderung 11.900, Ausfall 20 %), Wagner KG (Forderung 89.250, Ausfall 10 %). AB EWB 9.600. Ermittle die EWB und bilde den Buchungssatz.",
+      "back": "11.900 / 1,19 = 10.000 × 20 % = 2.000\n89.250 / 1,19 = 75.000 × 10 % = 7.500\n\nEWB = **9.500** (SB)\n\nAB 9.600 > SB 9.500 → Herabsetzung um **100**:\n\n**EWB an Erträge aus der Auflösung bzw. Herabsetzung von Wertberichtigungen auf Forderungen 100**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0160",
+      "front": "Aufgabe 17 a): Forderungsbestand 476.000, davon zweifelhaft 11.900 und 89.250. Nettoforderungen der letzten 5 Jahre 1 Mio., Forderungsverluste 50.000. AB PWB 18.100. Ermittle die PWB und bilde den Buchungssatz.",
+      "back": "476.000 − 11.900 − 89.250 = 374.850\n374.850 / 1,19 = 315.000\n315.000 × 50.000/1.000.000 (= 5 %) = **15.750** (SB)\n\nAB 18.100 > SB 15.750 → Herabsetzung um **2.350**:\n\n**PWB an Erträge aus der Auflösung bzw. Herabsetzung von Wertberichtigungen auf Forderungen 2.350**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0161",
+      "front": "Aufgabe 17 b): Forderungen 476.000, EWB 9.500, PWB 15.750. Wie erscheinen die Forderungen im SBK und in der Bilanz?",
+      "back": "**SBK:** Forderungen 476.000 im Soll; EWB 9.500 und PWB 15.750 im Haben.\n\n**Bilanz (aktivische Verrechnung):**\n476.000 − 9.500 − 15.750 = **450.750** auf der Aktivseite",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0162",
+      "front": "Was bedeutet **aktivische Verrechnung** der Wertberichtigungen in der Bilanz?",
+      "back": "EWB und PWB werden nicht als eigene Passivposten ausgewiesen, sondern **direkt vom Forderungsbestand auf der Aktivseite abgezogen**:\n\nBilanzansatz Forderungen = Forderungen − EWB − PWB",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0163",
+      "front": "Aufgabe 18 a): Münch OHG 7.735 (Ausfall 70 %), Willi KG 14.994 (Ausfall 60 %). AB EWB 15.600. Ermittle die EWB und den Buchungssatz.",
+      "back": "7.735 / 1,19 = 6.500 × 70 % = 4.550\n14.994 / 1,19 = 12.600 × 60 % = 7.560\n\nEWB = **12.110** (SB)\n\nAB 15.600 > SB 12.110 → Herabsetzung um **3.490**:\n\n**EWB an Erträge aus der Auflösung bzw. Herabsetzung von Wertberichtigungen auf Forderungen 3.490**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0164",
+      "front": "Aufgabe 18 a): Forderungsbestand 952.000, zweifelhaft 7.735 und 14.994. Nettoforderungen 5 Jahre 2 Mio., Verluste 100.000. AB PWB 10.000. Ermittle die PWB und den Buchungssatz.",
+      "back": "PWB-Satz = 100.000 / 2.000.000 = **5 %**\n\n952.000 − 7.735 − 14.994 = 929.271\n929.271 / 1,19 = 780.900\n780.900 × 5 % = **39.045** (SB)\n\nAB 10.000 < SB 39.045 → Erhöhung um **29.045**:\n\n**Einstellung PWB an PWB 29.045**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0165",
+      "front": "Aufgabe 18 b): Forderungen 952.000, EWB 12.110, PWB 39.045. Mit welchem Wert stehen die Forderungen in der Bilanz?",
+      "back": "Aktivische Verrechnung:\n\n952.000 − 12.110 − 39.045 = **900.845**",
+      "topic": "Bewertung von Forderungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 9"
+    },
+    {
+      "id": "erw-0166",
+      "front": "Wann werden **Sonstige Forderungen** bzw. **Sonstige Verbindlichkeiten** gebildet?",
+      "back": "Wenn Aufwendungen oder Erträge **im alten Geschäftsjahr** angefallen sind, aber **erst im neuen Jahr zu Zahlungen** (Ausgaben bzw. Einnahmen) führen.\n\n- Aufwand alt, Ausgabe neu → **Sonstige Verbindlichkeit**\n- Ertrag alt, Einnahme neu → **Sonstige Forderung**\n\nZweck: periodengerechte Erfolgsermittlung.",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10a"
+    },
+    {
+      "id": "erw-0167",
+      "front": "Die Dezembermiete (10.000) für unser Verwaltungsgebäude überweisen wir erst im Januar. Wie wird am 31.12. und im Januar gebucht?",
+      "back": "**31.12.:** Mietaufwand an Sonstige Verbindlichkeit 10.000\n→ Aufwand in der G+V des alten Jahres, Sonstige Verbindlichkeit im SBK (Haben)\n\n**Januar:** Sonstige Verbindlichkeit an Bank 10.000\n→ erfolgsneutral im neuen Jahr",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10a"
+    },
+    {
+      "id": "erw-0168",
+      "front": "Unser Mieter überweist die Dezembermiete (2.000) erst im Januar. Wie wird am 31.12. und im Januar gebucht?",
+      "back": "**31.12.:** Sonstige Forderung an Mieterträge 2.000\n→ Ertrag in der G+V des alten Jahres, Sonstige Forderung im SBK (Soll)\n\n**Januar:** Bank an Sonstige Forderung 2.000\n→ erfolgsneutral im neuen Jahr",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10a"
+    },
+    {
+      "id": "erw-0169",
+      "front": "Was ist eine **Aktive Rechnungsabgrenzung** (ARA) und was stellt sie dar?",
+      "back": "Aufwendungen, die im abzuschließenden Jahr **im Voraus bezahlt und gebucht** wurden, aber ganz oder teilweise dem **neuen Geschäftsjahr** zuzurechnen sind (z. B. vorausbezahlte Versicherung, Zinsen, Miete).\n\nDie ARA berichtigt das Aufwandskonto und stellt eine **Leistungsforderung** dar (Anspruch auf z. B. Nutzung der Räume im neuen Jahr).",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10b"
+    },
+    {
+      "id": "erw-0170",
+      "front": "Was ist eine **Passive Rechnungsabgrenzung** (PRA) und was stellt sie dar?",
+      "back": "Erträge, die im alten Jahr bereits **als Einnahme gebucht** wurden, wirtschaftlich aber dem **neuen Geschäftsjahr** zuzuordnen sind (z. B. im Voraus erhaltene Miete, Pacht, Zinsen).\n\nDie PRA korrigiert das Ertragskonto und stellt eine **Leistungsverbindlichkeit** dar (Verpflichtung, dem Mieter die Nutzung im neuen Jahr zu gewähren).",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10b"
+    },
+    {
+      "id": "erw-0171",
+      "front": "ARA-Beispiel: Monatsmiete 2.000; am 12.12.19 überweisen wir die Miete für 6 Monate im Voraus. Bilde die Buchungen am 12.12.19, 31.12.19 und 1.1.20.",
+      "back": "Auszahlung 2019, Aufwand 2019 (1 Monat) und 2020 (5 Monate).\n\n**12.12.19:** Mietaufwand an Bank 12.000\n**31.12.19:** ARAP an Mietaufwand 10.000\n→ G+V 2019: Mietaufwand 2.000; SBK: ARAP 10.000 (Soll)\n**1.1.20:** Mietaufwand an ARAP 10.000",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10b"
+    },
+    {
+      "id": "erw-0172",
+      "front": "PRA-Beispiel: Monatsmiete 3.000; unser Mieter überweist am 12.11.19 die Miete für 6 Monate im Voraus. Bilde die Buchungen am 12.11.19, 31.12.19 und 1.1.20.",
+      "back": "Einzahlung 2019, Ertrag 2019 (Nov./Dez. = 2 Monate) und 2020 (4 Monate).\n\n**12.11.19:** Bank an Mieterträge 18.000\n**31.12.19:** Mieterträge an PRAP 12.000\n→ G+V 2019: Mieterträge 6.000; SBK: PRAP 12.000 (Haben)\n**1.1.20:** PRAP an Mieterträge 12.000",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10b"
+    },
+    {
+      "id": "erw-0173",
+      "front": "Ist der ARAP ein Aktiv- oder Passivkonto, der PRAP?",
+      "back": "- **ARAP** = **Aktivkonto** (Leistungsforderung, steht im SBK im Soll)\n- **PRAP** = **Passivkonto** (Leistungsverbindlichkeit, steht im SBK im Haben)",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10b"
+    },
+    {
+      "id": "erw-0174",
+      "front": "Was sind **transitorische Posten**?",
+      "back": "Die **ARA und PRA**: Mit ihnen werden im alten Jahr **im Voraus gezahlte Aufwendungen** und **vereinnahmte Erträge** über die Schlussbilanz in die Erfolgsrechnung des neuen Geschäftsjahres übertragen (*transire* = hinübergehen).",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10b"
+    },
+    {
+      "id": "erw-0175",
+      "front": "Abgrenzung: Sonstige Forderungen/Verbindlichkeiten vs. aktive/passive Rechnungsabgrenzung – worin liegt der Unterschied?",
+      "back": "- **Sonstige Ford./Verb.**: Erfolg **alt**, Zahlung **neu** (Zahlung folgt nach)\n- **ARA/PRA** (transitorisch): Zahlung **alt**, Erfolg (ganz/teilweise) **neu** (Zahlung im Voraus)\n\nÜbersicht:\n- Aufwand alt, Ausgabe neu → Sonstige Verbindlichkeit\n- Ertrag alt, Einnahme neu → Sonstige Forderung\n- Ausgabe alt, Aufwand neu → ARA\n- Einnahme alt, Ertrag neu → PRA",
+      "topic": "Rechnungsabgrenzung",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 10a/10b"
+    },
+    {
+      "id": "erw-0176",
+      "front": "Was sind Rückstellungen und warum werden sie gebildet?",
+      "back": "Aufwendungen, die wirtschaftlich dem **alten Geschäftsjahr** zuzuordnen sind, deren **Höhe und/oder Fälligkeit** am Bilanzstichtag aber noch **nicht bekannt** ist.\n\nDie Beträge werden **geschätzt** und auf der **Passivseite** ausgewiesen – Zweck: **periodengerechte Erfolgsermittlung** (Zurechnung zur Periode der Verursachung).",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0177",
+      "front": "Worin unterscheiden sich Rückstellungen von (sonstigen) Verbindlichkeiten?",
+      "back": "Durch die **Ungewissheit**: Bei Rückstellungen ist die Ausgabe zwar **wahrscheinlich**, aber **unbestimmt** hinsichtlich **Höhe und/oder Eintrittszeitpunkt**. Sonstige Verbindlichkeiten sind genau bestimmbar.\n\nSchon **ein** unbestimmtes Merkmal reicht für die Passivierung als Rückstellung. Beide gehören zum handelsrechtlichen **Schuldenbegriff** (§ 249 HGB).",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0178",
+      "front": "Welche drei Gruppen von Rückstellungen unterscheidet § 249 HGB (laut Skript)?",
+      "back": "1. **Verbindlichkeitsrückstellungen**\n2. **Drohverlustrückstellungen**\n3. **Aufwandsrückstellungen**",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0179",
+      "front": "Was sind **Verbindlichkeitsrückstellungen** – nach welchem Prinzip werden sie gebildet und besteht Ansatzpflicht?",
+      "back": "Rückstellungen für **ungewisse Verbindlichkeiten** = **Außenverpflichtungen** (Verpflichtungen gegenüber Dritten). Größter Teil der bilanzierten Rückstellungen.\n\n- Bildung nach dem **Realisationsprinzip**\n- **Ansatzpflicht** (§ 249 Abs. 1 HGB)",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11a"
+    },
+    {
+      "id": "erw-0180",
+      "front": "Warum ist für erwartete Garantieleistungen auf im Jahr 2008 verkaufte Erzeugnisse bereits 2008 eine Rückstellung zu bilden?",
+      "back": "Der Garantieaufwand ist dem Jahr der **wirtschaftlichen Verursachung** (2008) zuzuordnen: Der 2008 realisierte Gewinn aus den Umsatzerlösen ist tatsächlich niedriger, weil die Garantieaufwendungen ihn mindern.\n\n→ Nach dem **Realisationsprinzip** ist eine **Garantierückstellung** (Verbindlichkeitsrückstellung) zu bilden.",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11a"
+    },
+    {
+      "id": "erw-0181",
+      "front": "Nenne Beispiele für Verbindlichkeitsrückstellungen.",
+      "back": "- Abfindungen bei Kündigungen\n- Pensionsrückstellungen\n- Prozesskostenrückstellungen\n- Garantiezusagen\n- Gewährleistungen ohne rechtliche Verpflichtung (Kulanz)\n- Steuernachzahlungen\n- Gewerbesteuerrückzahlung\n- ausstehende Rechnungen (z. B. Malerarbeiten 2008, Rechnung kommt erst im Folgejahr)",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11a"
+    },
+    {
+      "id": "erw-0182",
+      "front": "Was sind **Drohverlustrückstellungen** – nach welchem Prinzip werden sie gebildet und besteht Ansatzpflicht?",
+      "back": "Zukünftige, wahrscheinliche, aber unbestimmte **Außenverpflichtungen** aus drohenden Verlusten schwebender Geschäfte.\n\n- Bildung nach dem **Imparitätsprinzip** (Verlustantizipation) – bereits **vor** der eigentlichen Umsatztätigkeit, daher nicht Realisationsprinzip\n- **Passivierungspflicht** (laut Skript § 248 Abs. 2 HGB)",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11b"
+    },
+    {
+      "id": "erw-0183",
+      "front": "Beispiel: Wir kaufen Ende des Jahres Rohstoffe zum Festpreis von 80 €/Einheit, Lieferung im neuen Jahr. Am Stichtag beträgt der Marktpreis 70 €. Was ist zu tun?",
+      "back": "Es droht ein Verlust von **10 € je Einheit** aus dem schwebenden Geschäft.\n\n→ Am Abschlussstichtag ist eine **Drohverlustrückstellung** zu passivieren (Imparitätsprinzip, Pflicht).",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11b"
+    },
+    {
+      "id": "erw-0184",
+      "front": "Was sind **Aufwandsrückstellungen** und wann besteht für unterlassene Instandhaltung Ansatzpflicht bzw. -wahlrecht?",
+      "back": "**Innenverpflichtungen** („gegen sich selbst“), notwendig für einen ungestörten Betriebsablauf; Bildung nach dem **Realisationsprinzip**.\n\nUnterlassene Instandhaltung:\n- Nachholung in den **ersten 3 Monaten** des Folgejahres → **Ansatzpflicht**\n- Nachholung im **4. bis 12. Monat** → laut Skript nur **Ansatzwahlrecht**",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11c"
+    },
+    {
+      "id": "erw-0185",
+      "front": "Abgrenzung: Welche Rückstellungsart ist Außen-, welche Innenverpflichtung und welches Prinzip liegt jeweils zugrunde?",
+      "back": "- **Verbindlichkeitsrückstellung**: Außenverpflichtung, Realisationsprinzip\n- **Drohverlustrückstellung**: Außenverpflichtung, **Imparitätsprinzip**\n- **Aufwandsrückstellung**: **Innenverpflichtung**, Realisationsprinzip",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11b/c"
+    },
+    {
+      "id": "erw-0186",
+      "front": "Wie wird eine Rückstellung gebildet und wie wirkt das auf den Gewinn?",
+      "back": "**Aufwandskonto an Rückstellung** (geschätzter, periodengerechter Betrag)\n\nDa ein Aufwand gebucht wird, **vermindert sich der Gewinn** (Stichwort: **Bilanzpolitik**).",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0187",
+      "front": "Wann sind Rückstellungen aufzulösen und welche drei Fälle sind denkbar?",
+      "back": "Wenn der **Grund der Rückstellung entfallen** ist. Da sie auf Schätzungen beruhen:\n\n1. Rückstellung **=** Zahlung → erfolgsneutral\n2. Rückstellung **>** Zahlung → **Ertrag** (Erträge aus der Auflösung von Rückstellungen)\n3. Rückstellung **<** Zahlung → **Aufwand** (Periodenfremde Aufwendungen)",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0188",
+      "front": "Wir rechnen zum 31.12.2019 mit einer Steuernachzahlung für 2019 über 10.000. Buchungssatz und Wirkung?",
+      "back": "**Steueraufwand an Rückstellung 10.000**\n\n- G+V 2019: Steueraufwand 10.000 (Soll)\n- SBK 2019: Rückstellungen 10.000 (Haben)",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0189",
+      "front": "Rückstellung 10.000 für Steuernachzahlung. Im Juli des Folgejahres beträgt die Nachzahlung tatsächlich **13.000** (Überweisung). Buchungssatz?",
+      "back": "Rückstellung < Zahlung → Aufwand für die Differenz:\n\n**Rückstellungen 10.000, Periodenfremder Aufwand 3.000 an Bank 13.000**\n\nG+V des Folgejahres: Periodenfremder Aufwand 3.000 (Soll).",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0190",
+      "front": "Rückstellung 10.000 für Steuernachzahlung. Im Juli des Folgejahres beträgt die Nachzahlung tatsächlich nur **9.000** (Überweisung). Buchungssatz?",
+      "back": "Rückstellung > Zahlung → Ertrag für die Differenz:\n\n**Rückstellungen 10.000 an Bank 9.000, Erträge aus der Auflösung von Rückstellungen 1.000**\n\nG+V des Folgejahres: Ertrag 1.000 (Haben).",
+      "topic": "Rückstellungen",
+      "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
     }
   ]
 }
