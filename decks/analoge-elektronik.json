@@ -302,6 +302,552 @@
       "back": "$r_D = \\frac{V_T}{I_D}$ ist **umgekehrt proportional** zum DC-Strom im Arbeitspunkt:\n\n- größerer $I_D$ → steilere Kennlinie → kleineres $r_D$\n- doppelter Strom → halber Kleinsignalwiderstand\n\nDer Arbeitspunkt (DC-Spannung über der Diode) legt also das Kleinsignalverhalten fest.",
       "topic": "Kleinsignalmodell",
       "source": "Skript Analog Electronics (Leitis), Kap. 2.7, S. 25"
+    },
+    {
+      "id": "ael-0044",
+      "front": "Welche zwei Klassen von Bipolartransistoren (BJT) gibt es, und wofür stehen die Anschlüsse B, C und E?",
+      "back": "- **NPN**- und **PNP**-Transistoren\n- **B** = Base (Basis), **C** = Collector (Kollektor), **E** = Emitter\n\nFür die Klausur ist laut Notiz **nur der NPN-Transistor** relevant.",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.1–5.2, S. 49–50 (Notiz)"
+    },
+    {
+      "id": "ael-0045",
+      "front": "Woran erkennt man das Schaltsymbol eines NPN-Transistors, und wie sind Ströme und Potentiale eingezeichnet?",
+      "back": "- Der **Pfeil am Emitter zeigt nach außen** (von der Basis weg); beim PNP zeigt er zur Basis hin.\n- $I_B$ fließt **in die Basis**, $I_C$ **in den Kollektor**, $I_E$ **aus dem Emitter** heraus.\n- Kollektor liegt auf **höherem**, Emitter auf **niedrigerem** Potential; $V_{BE}$ liegt zwischen Basis und Emitter.",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.1–5.2.1, S. 49–50"
+    },
+    {
+      "id": "ael-0046",
+      "front": "Wie ist ein NPN-Bipolartransistor aufgebaut (Querschnitt)?",
+      "back": "- Zwei **n-dotierte** Schichten bilden **Kollektor** und **Emitter**.\n- Dazwischen liegt eine **dünne p-dotierte** Schicht: die **Basis**.\n- Das n-Gebiet am Emitter ist **stärker dotiert** ($n^+$).",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.1, S. 50"
+    },
+    {
+      "id": "ael-0047",
+      "front": "Durch welches Diodenmodell kann man einen NPN-Transistor veranschaulichen?",
+      "back": "Durch **zwei Dioden**, deren **Anoden in der Basis** zusammengeführt sind und deren **Kathoden** zum **Kollektor** bzw. **Emitter** führen:\n\n- Basis-Kollektor-Diode (B → C)\n- Basis-Emitter-Diode (B → E)\n\nDas ist nur ein Modell: Zwei echte Einzeldioden ergeben keinen Transistor, weil die Basis dafür dünn sein muss.",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.1, S. 50 (Notiz)"
+    },
+    {
+      "id": "ael-0048",
+      "front": "Warum vertauscht man Kollektor und Emitter eines NPN-Transistors nicht, obwohl der Aufbau (n-p-n) symmetrisch wirkt?",
+      "back": "Theoretisch kann man C und E vertauschen, aber das **n-Gebiet am Emitter ist stärker dotiert** ($n^+$).\n\nIm vertauschten Betrieb (Reverse Active Region) ist die **Stromverstärkung deshalb sehr schlecht**, also macht man das nicht.",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.1, S. 50 (Notiz)"
+    },
+    {
+      "id": "ael-0049",
+      "front": "Welche Grundbeziehungen gelten für die Ströme $I_B$, $I_C$ und $I_E$ am NPN-Transistor?",
+      "back": "- Der kleine Basisstrom steuert den großen Kollektorstrom: $I_C \\sim I_B$, also $I_C = \\beta \\cdot I_B$ (Stromverstärkung $\\beta$)\n- Knotenregel: $I_E = I_C + I_B$",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.1, S. 50 (Notiz)"
+    },
+    {
+      "id": "ael-0050",
+      "front": "Was unterscheidet den **analogen** vom **digitalen** Betrieb eines NPN-Transistors (Emitter auf Masse, Kollektor über Widerstand an $V_{CC}$)?",
+      "back": "- **Analog**: Ein kleines Eingangssignal $v_i$ (z. B. Sinus) an der Basis wird **verstärkt**. Der Ausgang $V_o$ schwingt zwischen 0 V und $V_{CC}$ (z. B. 5 V).\n- **Digital**: Ein Rechtecksignal schaltet den Transistor **ein/aus**. Der Ausgang ist das **invertierte Signal** (5 V ≙ „1“, 0 V ≙ „0“).",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.1, S. 50 (Notiz)"
+    },
+    {
+      "id": "ael-0051",
+      "front": "Welche vier Betriebsarten hat ein BJT, und in welchem Zustand sind dabei die beiden PN-Übergänge?",
+      "back": "- **Forward Active**: BE-Diode leitet, BC-Diode sperrt\n- **Reverse Active**: BE-Diode sperrt, BC-Diode leitet\n- **Cut-off**: beide Dioden sperren\n- **Saturation**: beide Dioden leiten",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.2, S. 51"
+    },
+    {
+      "id": "ael-0052",
+      "front": "Was kennzeichnet die **Forward Active Region** eines BJT, und wofür wird sie genutzt?",
+      "back": "- **Emitterdiode in Flussrichtung** ($V_{BE} \\approx 0{,}7\\,V$), **Kollektordiode in Sperrrichtung**\n- Bereich zum **Verstärken** von Signalen: der typische **Analogbetrieb**\n- Man betreibt den Transistor dort, wo die Verstärkung etwa linear ist (Gl. 16/17).",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.2, S. 51"
+    },
+    {
+      "id": "ael-0053",
+      "front": "Was ist die **Reverse Active Region** eines BJT, und warum nutzt man sie nicht?",
+      "back": "- **BC-Übergang in Flussrichtung**, **BE-Übergang in Sperrrichtung**\n- Funktioniert ähnlich wie Forward Active, nur mit umgekehrten Spannungsvorzeichen.\n- Die **Stromverstärkung ist sehr schlecht** (Emitter ist stärker dotiert als der Kollektor), deshalb wird sie **nicht genutzt**.",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.2, S. 51 (Notiz)"
+    },
+    {
+      "id": "ael-0054",
+      "front": "Was kennzeichnet die **Cut-off Region** (Sperrbereich) eines BJT?",
+      "back": "- **Beide Dioden sperren** (z. B. $V_{BE} = 0\\,V$).\n- Theoretisch fließt **kein Strom**, der Transistor wirkt wie ein **offener Schalter** (digital „aus“). Dann ist $V_{CE} \\approx V_{CC}$.\n- In der Praxis fließt ein kleiner Reststrom, er ist also ein **nicht-idealer Schalter**.",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.2, S. 51 (Notiz)"
+    },
+    {
+      "id": "ael-0055",
+      "front": "Was kennzeichnet die **Saturation Region** (Sättigung) eines BJT?",
+      "back": "- **Beide PN-Übergänge leiten**. In der Basis sind mehr Ladungsträger, als für den Kollektorstrom nötig sind.\n- $I_C$ ist **unabhängig von $I_B$**.\n- Der Transistor wirkt wie ein **geschlossener Schalter** mit konstantem Widerstand (über $V_{BE}$ steuerbar), also digital „ein“.\n- Typisch: $V_{BE} \\approx 0{,}7\\,V$, $V_{CE} \\approx 0\\,V$.",
+      "topic": "BJT Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.2, S. 51 (Notiz)"
+    },
+    {
+      "id": "ael-0056",
+      "front": "Wie hängen $I_E$, $I_B$ und $I_C$ zusammen, und warum darf man $I_B$ oft vernachlässigen?",
+      "back": "$$I_E = I_B + I_C \\approx I_C$$\n\nBei einer Stromverstärkung $B \\approx \\beta \\geq 100$ ist $I_B \\ll I_C$, also vernachlässigbar.\n\nDas gilt in der Forward Active Region und in der Sättigung.",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3, S. 52"
+    },
+    {
+      "id": "ael-0057",
+      "front": "Wie ist die **Großsignal**-Stromverstärkung $B$ eines BJT definiert?",
+      "back": "$$B = \\frac{I_C}{I_B} = \\frac{I_E}{I_B} - 1$$\n\nHerleitung: $I_E = I_B + I_C \\Rightarrow \\frac{I_E}{I_B} = 1 + \\frac{I_C}{I_B} = 1 + B$",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3, S. 52"
+    },
+    {
+      "id": "ael-0058",
+      "front": "Wie sind die **Kleinsignal**-Stromverstärkungen $\\beta$ und $\\alpha$ eines BJT definiert?",
+      "back": "- $\\beta \\approx \\frac{i_c}{i_b}$ (Kleinsignal-Kollektor- zu Basisstrom), und es gilt $\\beta \\approx B$.\n- $\\alpha = \\frac{i_c}{i_e} < 1$, denn $i_e = i_c + i_b > i_c$.",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3, S. 52"
+    },
+    {
+      "id": "ael-0059",
+      "front": "Ein BJT hat $\\beta = 100$. Wie groß ist $\\alpha$?",
+      "back": "Mit $i_e = i_c + i_b$ und $i_c = \\beta\\, i_b$:\n\n$$\\alpha = \\frac{i_c}{i_e} = \\frac{\\beta}{\\beta + 1} = \\frac{100}{101} \\approx 0{,}99$$\n\n$\\alpha$ ist also knapp unter 1.",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3, S. 52"
+    },
+    {
+      "id": "ael-0060",
+      "front": "Welche Ströme fließen in der Cut-off Region eines BJT (mathematisches Modell)?",
+      "back": "Ohne Basis-Emitter-Spannung kann kein Strom fließen:\n\n$$V_{BE} = 0 \\;\\Rightarrow\\; I_B = I_C = I_E = 0$$",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3, S. 52"
+    },
+    {
+      "id": "ael-0061",
+      "front": "Wie unterscheidet man anhand von $V_{CE}$ zwischen Sättigung und Forward Active Region, und wie verhält sich der BJT jeweils?",
+      "back": "- $V_{CE} < V_{CE,sat}$: **Sättigung**. Der BJT verhält sich wie ein **variabler Widerstand mit kleinem Wert**.\n- $V_{CE} > V_{CE,sat}$: **Forward Active**. Der BJT verhält sich wie eine **Stromquelle**.\n\nTypisch gilt $0{,}3\\,V \\lesssim V_{CE,sat} \\lesssim 0{,}5\\,V$.",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3–5.2.4, S. 52–53"
+    },
+    {
+      "id": "ael-0062",
+      "front": "Wie lautet die Gleichung für den Kollektorstrom $I_C$ in der Forward Active Region (ohne Early-Effekt)?",
+      "back": "$$I_C = I_s \\cdot \\left(e^{\\frac{V_{BE}}{V_T}} - 1\\right) \\approx I_s \\cdot e^{\\frac{V_{BE}}{V_T}}$$\n\n- $I_s$: Sättigungssperrstrom\n- $V_T$: Temperaturspannung\n\nDer Zusammenhang ist exponentiell, wie bei der Diode.",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3, S. 52"
+    },
+    {
+      "id": "ael-0063",
+      "front": "Wie berücksichtigt man den Early-Effekt in der Gleichung für $I_C$, und was bewirkt er?",
+      "back": "$$I_C = I_s \\cdot \\left(e^{\\frac{V_{BE}}{V_T}} - 1\\right) \\cdot \\left(\\frac{V_{CE}}{V_A} + 1\\right)$$\n\n- $V_A$: **Early-Spannung**\n- Der Faktor $\\left(\\frac{V_{CE}}{V_A} + 1\\right)$ ist der **nicht-ideale Faktor**: $I_C$ steigt mit $V_{CE}$ leicht an. Die Ausgangskennlinien sind also nicht waagrecht.",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.3, S. 52 (Notiz)"
+    },
+    {
+      "id": "ael-0064",
+      "front": "Wie sieht die **Übertragungskennlinie** (Transfer Characteristic) eines NPN-BJT aus?",
+      "back": "Sie zeigt $I_C$ über $V_{BE}$ und verläuft **wie eine PN-Diode in Flussrichtung**:\n\n- bis ca. 0,6 V praktisch kein Strom\n- danach steiler, **exponentieller** Anstieg: $I_C = I_s \\cdot e^{V_{BE}/V_T}$",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.4, S. 53 (Notiz)"
+    },
+    {
+      "id": "ael-0065",
+      "front": "Was zeigt das **Ausgangskennlinienfeld** (IV-Characteristics) eines NPN-BJT?",
+      "back": "$I_C$ über $V_{CE}$, mit $I_B$ bzw. $V_{BE}$ als Parameter. Jede Kurve gehört zu einem Basisstrom, und mit steigendem $I_B$ liegen die Kurven höher.\n\n- **Links** (kleines $V_{CE}$): steiler Anstieg, **Sättigungsbereich**\n- **Rechts** ($V_{CE} > V_{CE,sat}$): nahezu waagrecht, **Forward Active**. Ideal gilt $I_C \\neq f(V_{CE})$, der BJT ist eine **gesteuerte Stromquelle** $\\beta \\cdot I_B$.\n- Real steigen die Kurven leicht an (Early-Effekt).",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.4, S. 53 (Notiz)"
+    },
+    {
+      "id": "ael-0066",
+      "front": "In welchem Bereich des Ausgangskennlinienfelds betreibt man einen BJT als **Verstärker oder Stromquelle**?",
+      "back": "Oberhalb der Sättigungsspannung, also in der **Forward Active Region**:\n\n$$V_{CE} > V_{CE,sat} \\quad (0{,}3\\,V \\lesssim V_{CE,sat} \\lesssim 0{,}5\\,V)$$\n\nDort hängt $I_C$ (nahezu) nur von $I_B$ bzw. $V_{BE}$ ab.",
+      "topic": "BJT Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 5.2.4, S. 53"
+    },
+    {
+      "id": "ael-0067",
+      "front": "Wie ist eine **Darlington-Schaltung** aufgebaut, und wofür verwendet man sie?",
+      "back": "- **Zwei Transistoren gleichen Typs** (NPN–NPN oder PNP–PNP)\n- Der **Emitter von T1 speist die Basis von T2**, die Kollektoren sind verbunden.\n- Ergebnis: eine **sehr hohe Stromverstärkung** („Super-β“), z. B. in **Spannungsreglern** (Power Regulators).",
+      "topic": "Darlington-Schaltung",
+      "source": "Skript Analog Electronics (Leitis), Exercise 10a, S. 57"
+    },
+    {
+      "id": "ael-0068",
+      "front": "Leite die Gesamtstromverstärkung $\\beta_{tot} = I_C / I_B$ einer Darlington-Schaltung her.",
+      "back": "1. $I_C = I_{C1} + I_{C2} = \\beta_1 I_{B1} + \\beta_2 I_{B2}$\n2. $I_{B2} = I_{E1} = I_{C1} + I_{B1} = (\\beta_1 + 1)\\, I_{B1}$\n3. $I_C = \\beta_1 I_{B1} + \\beta_2 (\\beta_1 + 1)\\, I_{B1}$, dann durch $I_{B1}$ teilen:\n\n$$\\beta_{tot} = \\beta_1 + \\beta_2 + \\beta_1 \\beta_2 \\approx \\beta_1 \\cdot \\beta_2$$\n\nDie Näherung gilt für große β-Werte.",
+      "topic": "Darlington-Schaltung",
+      "source": "Skript Analog Electronics (Leitis), Exercise 10a, S. 57 (Lösung)"
+    },
+    {
+      "id": "ael-0069",
+      "front": "Welche Basis-Emitter-Spannung $V_{BE}$ braucht eine Darlington-Schaltung?",
+      "back": "Zwei BE-Strecken liegen in Reihe:\n\n$$V_{BE} = V_{BE1} + V_{BE2} = 0{,}7\\,V + 0{,}7\\,V = 1{,}4\\,V$$",
+      "topic": "Darlington-Schaltung",
+      "source": "Skript Analog Electronics (Leitis), Exercise 10a, S. 57 (Lösung)"
+    },
+    {
+      "id": "ael-0070",
+      "front": "Was ist ein **Sziklai-Paar**, und wie groß ist seine Stromverstärkung $\\beta_{tot}$?",
+      "back": "Eine **komplementäre Darlington-Schaltung** aus einem NPN (T1) und einem PNP (T2).\n\nHerleitung:\n- $I_C = I_{E2} = I_{C2} + I_{B2} = I_{B2}(\\beta_2 + 1)$\n- $|I_{B2}| = I_{C1} = \\beta_1 I_{B1}$\n- $I_C = \\beta_1 I_{B1} (\\beta_2 + 1)$\n\n$$\\beta_{tot} = \\beta_1 \\beta_2 + \\beta_1 \\approx \\beta_1 \\cdot \\beta_2$$",
+      "topic": "Darlington-Schaltung",
+      "source": "Skript Analog Electronics (Leitis), Exercise 10b, S. 57 (Lösung)"
+    },
+    {
+      "id": "ael-0071",
+      "front": "Welche Eingangsspannung $V_{BE}$ braucht ein Sziklai-Paar im Vergleich zur Darlington-Schaltung?",
+      "back": "- **Sziklai**: $V_{BE} = 0{,}7\\,V$ (nur **eine** BE-Strecke zwischen B und E)\n- **Darlington**: $V_{BE} = 1{,}4\\,V$ (zwei BE-Strecken in Reihe)\n\nDie Stromverstärkung ist bei beiden etwa $\\beta_1 \\cdot \\beta_2$.",
+      "topic": "Darlington-Schaltung",
+      "source": "Skript Analog Electronics (Leitis), Exercise 10, S. 57 (Lösung)"
+    },
+    {
+      "id": "ael-0072",
+      "front": "Wie werden Feldeffekttransistoren (FET) grob eingeteilt?",
+      "back": "- **JFET** (Junction FET, Junction ≙ Sperrschicht): nur **Depletion**-Typ, N- oder P-Kanal. Laut Notiz *nicht so relevant*.\n- **MOSFET** (Metal Oxide Semiconductor FET):\n  - **Depletion** (N- oder P-Kanal)\n  - **Enhancement** (N-Kanal = nMOS, P-Kanal = pMOS)",
+      "topic": "FET-Übersicht",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.1, S. 58 (Notiz)"
+    },
+    {
+      "id": "ael-0073",
+      "front": "Was unterscheidet einen **Depletion**- von einem **Enhancement**-MOSFET?",
+      "back": "- **Depletion** = **selbstleitend** (Verarmungstyp): leitet schon bei $V_{GS} = 0$ (conducting at zero bias)\n- **Enhancement** = **selbstsperrend** (Anreicherungstyp): sperrt bei $V_{GS} = 0$ (non conducting at zero bias)\n\nDepletion-Typen kommen laut Notiz in der Vorlesung nicht weiter vor.",
+      "topic": "FET-Übersicht",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.1, S. 58 (Notiz)"
+    },
+    {
+      "id": "ael-0074",
+      "front": "Wofür steht **CMOS**?",
+      "back": "**Complementary MOS**: die Kombination von **nMOS** und **pMOS** (beide Enhancement-Typ) in einer Schaltung.",
+      "topic": "FET-Übersicht",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.1, S. 58 (Notiz)"
+    },
+    {
+      "id": "ael-0075",
+      "front": "Welche Anschlüsse hat ein MOS-Transistor?",
+      "back": "- **G** = Gate\n- **D** = Drain\n- **S** = Source\n- **B** = Bulk (Body, Substrat)",
+      "topic": "FET-Übersicht",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.2, S. 59 (Notiz)"
+    },
+    {
+      "id": "ael-0076",
+      "front": "Was unterscheidet MOSFET-Symbole mit **drei** und mit **vier** Anschlüssen, und wodurch sind Source und Drain festgelegt?",
+      "back": "- **4 Anschlüsse**: Der Bulk ist separat herausgeführt.\n- **3 Anschlüsse**: Der Bulk ist intern **mit Source verbunden**.\n- Source und Drain werden durch die **angelegte Spannung** definiert. Beim n-Kanal ist die **Source** der Anschluss mit der **niedrigeren Spannung**.",
+      "topic": "FET-Übersicht",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.2, S. 59; Kap. 6.3.3, S. 65"
+    },
+    {
+      "id": "ael-0077",
+      "front": "Wie ist ein NMOS-Transistor aufgebaut (Querschnitt)?",
+      "back": "- **p⁻-Substrat** (Bulk)\n- Zwei **n⁺-Diffusionsgebiete** bilden **Source** und **Drain**.\n- Dazwischen liegt das **Gate**: eine Metall-Elektrode (z. B. Al), durch eine **Oxidschicht** (SiO₂, Isolator) vom Halbleiter getrennt.\n- Der Kanal zwischen den n-Gebieten wird über die Ladung des **Gate-Kondensators** gesteuert.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.1, S. 60 (Notiz)"
+    },
+    {
+      "id": "ael-0078",
+      "front": "Warum fließt beim MOSFET kein Gatestrom, und was folgt daraus für die Ansteuerung?",
+      "back": "Das Gate ist durch das **Oxid elektrisch isoliert**, also gilt $I_G = 0$.\n\nDer MOSFET kann deshalb **nur durch eine Spannung** ($V_{GS}$) gesteuert werden. Der BJT dagegen wird über den Basisstrom gesteuert.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.1, S. 60 (Notiz)"
+    },
+    {
+      "id": "ael-0079",
+      "front": "Warum legt man den Bulk-Anschluss eines NMOS auf das **niedrigste Potential** der Schaltung?",
+      "back": "Zwischen den n⁺-Gebieten (Source/Drain) und dem p-Substrat liegen **parasitäre PN-Dioden**.\n\nLiegt der Bulk auf dem niedrigsten Potential, sind diese Dioden **immer in Sperrrichtung**, und es entstehen keine Kurzschlüsse. Der Anschluss ist nur für diesen Zweck da.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.1, S. 60 (Notiz)"
+    },
+    {
+      "id": "ael-0080",
+      "front": "Was ist die **Threshold Voltage** $V_{th}$ eines MOSFET?",
+      "back": "Die **Schwellspannung**: die Gate-Source-Spannung, ab der **Inversion** eintritt, also ein leitender Kanal entsteht (in den Notizen z. B. 0,65 V).\n\n$V_{th}$ hängt von der **Dotierung** ab und lässt sich in einem weiten Bereich einstellen.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3–6.3.4, S. 62, 67 (Notiz)"
+    },
+    {
+      "id": "ael-0081",
+      "front": "Was passiert im NMOS im **Accumulation Mode**?",
+      "back": "- $V_{GS} \\neq 0$, aber $V_{GS} \\ll V_{th}$ (negative Ladung vom Gate zum Bulk); $V_S = V_D = V_B = 0$\n- **Löcher werden unter das Gate gezogen**, es bildet sich eine Akkumulationsschicht.\n- Der MOSFET wirkt wie ein **Kondensator**, es fließt kein Drainstrom.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3, S. 62"
+    },
+    {
+      "id": "ael-0082",
+      "front": "Was passiert im NMOS im **Depletion Mode**?",
+      "back": "- Positive Gatespannung, aber unter der Schwelle: $V_{GS} < V_{th}$\n- **Löcher unter dem Gate werden abgestoßen**, es entsteht eine **Verarmungszone** ohne freie Ladungsträger.\n- Die positive Gate-Ladung wird durch die **ortsfesten negativen Akzeptor-Ionen** ausgeglichen.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3, S. 63"
+    },
+    {
+      "id": "ael-0083",
+      "front": "Was passiert im NMOS im **Inversion Mode**?",
+      "back": "- $V_{GS} > V_{th}$\n- Der Bereich unter dem Gate wird **invertiert**: Im p-Material entsteht ein **n-Kanal** mit hoher Dichte **freier Elektronen**.\n- Darunter liegt die Verarmungszone mit negativen Akzeptor-Ionen.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3, S. 64"
+    },
+    {
+      "id": "ael-0084",
+      "front": "Was kennzeichnet die **Linear Region** eines NMOS, und wie verhält sich der Transistor dort?",
+      "back": "- Bedingung: $V_{GS} > V_{th}$ und $V_{DS} \\leq V_{eff} = V_{GS} - V_{th}$\n- $I_D$ steigt **linear mit $V_{DS}$**, bis der Pinch-off erreicht ist. Der Kanal wird zum Drain hin dünner.\n- Der Transistor verhält sich wie ein **Widerstand** mit kleinem $r_{DS}$.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3, S. 65 (Notiz)"
+    },
+    {
+      "id": "ael-0085",
+      "front": "Was kennzeichnet die **Saturation Region** eines NMOS, und wie verhält sich der Transistor dort?",
+      "back": "- Bedingung: $V_{GS} > V_{th}$ und $V_{DS} > V_{eff}$\n- Der Kanal ist am Drain-Ende **abgeschnürt** (Pinch-off). Der Pinch-off-Punkt wandert mit $V_{DS}$, und die Ladungsträger überwinden den abgeschnürten Bereich durch die hohe Feldstärke.\n- $I_D$ steigt nicht mehr an (gesättigt) und hängt **nur noch von $V_{GS}$** ab.\n- Der Transistor verhält sich wie eine **gesteuerte Stromquelle** mit großem $r_{DS}$.",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3, S. 66 (Notiz)"
+    },
+    {
+      "id": "ael-0086",
+      "front": "Was bedeuten $V_{sat}$ und $V_{eff}$ beim MOSFET, und wie berechnet man sie?",
+      "back": "- $V_{sat}$: **Saturation Voltage** (Sättigungsspannung)\n- $V_{eff}$: **Effective Voltage**\n\n$$V_{sat} = V_{eff} = V_{GS} - V_{th}$$\n\nSie ist die Grenze zwischen Linear Region ($V_{DS} < V_{sat}$) und Saturation Region ($V_{DS} > V_{sat}$).",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3, S. 65 (Notiz)"
+    },
+    {
+      "id": "ael-0087",
+      "front": "Warum nutzt man beim MOSFET die **Saturation Region** für die analoge Signalverarbeitung?",
+      "back": "Dort hängt $I_D$ (nahezu) **nur von $V_{GS}$** ab, kaum von $V_{DS}$. Der Transistor ist also eine **spannungsgesteuerte Stromquelle**.\n\nBeispiel Verstärker: $V_{DD}$ – Widerstand $R$ – NMOS gegen Masse. Ein kleines $v_i$ am Gate ändert $I_D$, und am Ausgang erscheint $V_o = V_{DS}$ verstärkt (und invertiert).",
+      "topic": "NMOS Aufbau & Betriebsarten",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.3, S. 66 (Notiz)"
+    },
+    {
+      "id": "ael-0088",
+      "front": "Welcher Drainstrom fließt in der **Cut-off Region** (Subthreshold) eines NMOS?",
+      "back": "$$V_{GS} < V_{th} \\;\\Rightarrow\\; I_D = 0$$\n\nDieser Bereich wird **digital** genutzt (Schalter aus).",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4, S. 67 (Notiz)"
+    },
+    {
+      "id": "ael-0089",
+      "front": "Wie lautet die Gleichung für $I_D$ eines NMOS in der **Linear Region**, und unter welchen Bedingungen gilt sie?",
+      "back": "Gültig für $V_{GS} > V_{th}$ und $V_{DS} < V_{sat}$:\n\n$$I_D = k_n \\cdot \\left[(V_{GS} - V_{th}) \\cdot V_{DS} - \\frac{V_{DS}^2}{2}\\right]$$\n\nStruktur: $y = a \\cdot x - \\frac{x^2}{2}$, also ein **linearer** und ein **quadratischer** Anteil in $V_{DS}$.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4, S. 67 (Notiz)"
+    },
+    {
+      "id": "ael-0090",
+      "front": "Was ist $k_n$ in den MOSFET-Gleichungen, und welche Einheit hat es?",
+      "back": "$k_n$ ist der **Transkonduktanzparameter** (Transconductance Parameter).\n\n- Einheit: $\\frac{A}{V^2}$\n- Er wird meist in Aufgaben bzw. im Datenblatt angegeben.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4, S. 67"
+    },
+    {
+      "id": "ael-0091",
+      "front": "Wie lautet die (vereinfachte) Gleichung für $I_D$ eines NMOS in der **Saturation Region**?",
+      "back": "Gültig für $V_{GS} > V_{th}$ und $V_{DS} > V_{DS,sat}$:\n\n$$I_D = \\frac{1}{2} k_n \\cdot (V_{GS} - V_{th})^2$$\n\n$I_D \\neq f(V_{DS})$: Der Strom hängt nur (quadratisch) von $V_{GS}$ ab.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4, S. 67 (Notiz)"
+    },
+    {
+      "id": "ael-0092",
+      "front": "Was ist die **Kanallängenmodulation** $\\lambda$, und wie erweitert sie die Sättigungsgleichung?",
+      "back": "$$I_D = \\frac{1}{2} k_n \\cdot (V_{GS} - V_{th})^2 \\cdot (1 + \\lambda \\cdot V_{DS})$$\n\n$\\lambda$ (Channel Length Modulation) beschreibt die **kleine Abhängigkeit des Sättigungsstroms von $V_{DS}$**. Deshalb steigen die Kennlinien im Sättigungsbereich leicht an.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4–6.3.5, S. 67–68"
+    },
+    {
+      "id": "ael-0093",
+      "front": "Welche Betriebsbereiche des NMOS nutzt man **digital** und welchen **analog**?",
+      "back": "- **Cut-off** ($I_D = 0$, Schalter offen) und **Linear Region** (kleiner Widerstand, Schalter zu): **digital**\n- **Saturation Region** (gesteuerte Stromquelle): **analog** (Verstärker)",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4, S. 67 (Notiz)"
+    },
+    {
+      "id": "ael-0094",
+      "front": "Wie sieht die **Übertragungskennlinie** eines NMOS aus?",
+      "back": "$I_D$ über $V_{GS}$:\n\n- unterhalb von $V_{th}$: $I_D \\approx 0$\n- oberhalb von $V_{th}$: **quadratischer Anstieg**, $I_D = \\frac{1}{2} k_n (V_{GS} - V_{th})^2$\n- Für verschiedene $V_{DS}$ gibt es leicht unterschiedliche Kurven: Hier sieht man die Kanallängenmodulation $\\lambda$.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.5, S. 68"
+    },
+    {
+      "id": "ael-0095",
+      "front": "Wie ist das **Ausgangskennlinienfeld** eines NMOS aufgebaut?",
+      "back": "$I_D$ über $V_{DS}$, mit $V_{GS}$ als Parameter:\n\n- **Linear Region** (links): Der Transistor wirkt wie ein Widerstand, $I_D = k_n[(V_{GS} - V_{th})V_{DS} - V_{DS}^2/2]$.\n- Am **Sättigungspunkt** $V_{sat} = V_{GS} - V_{th}$ (hängt von $V_{GS}$ ab) beginnt die\n- **Saturation Region** (rechts): nahezu waagrecht. $I_D = \\frac{1}{2} k_n (V_{GS} - V_{th})^2 (1 + \\lambda V_{DS})$, die Abhängigkeit von $V_{DS}$ kommt nur über $\\lambda$.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.5, S. 68 (Notiz)"
+    },
+    {
+      "id": "ael-0096",
+      "front": "Ein NMOS hat $k_n = 2\\,mA/V^2$, $V_{th} = 1\\,V$, $V_{GS} = 3\\,V$ und $V_{DS} = 5\\,V$. In welchem Bereich arbeitet er, und wie groß ist $I_D$ (ohne $\\lambda$)?",
+      "back": "1. $V_{sat} = V_{GS} - V_{th} = 2\\,V$\n2. $V_{DS} = 5\\,V > V_{sat}$, also **Saturation Region**\n3. $I_D = \\frac{1}{2} k_n (V_{GS} - V_{th})^2 = \\frac{1}{2} \\cdot 2\\,\\frac{mA}{V^2} \\cdot (2\\,V)^2 = 4\\,mA$",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4, S. 67"
+    },
+    {
+      "id": "ael-0097",
+      "front": "Derselbe NMOS ($k_n = 2\\,mA/V^2$, $V_{th} = 1\\,V$, $V_{GS} = 3\\,V$) liegt jetzt bei $V_{DS} = 1\\,V$. Bereich und $I_D$?",
+      "back": "1. $V_{sat} = 2\\,V$, und $V_{DS} = 1\\,V < V_{sat}$, also **Linear Region**\n2. $I_D = k_n \\left[(V_{GS} - V_{th}) V_{DS} - \\frac{V_{DS}^2}{2}\\right] = 2\\,\\frac{mA}{V^2} \\cdot \\left[2\\,V \\cdot 1\\,V - 0{,}5\\,V^2\\right] = 3\\,mA$",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Kap. 6.3.4, S. 67"
+    },
+    {
+      "id": "ael-0098",
+      "front": "NMOS mit Lastwiderstand: $V_{DD} = 9\\,V$, $R_L = 1{,}2\\,k\\Omega$. Wie zeichnet man die Lastgerade ins Ausgangskennlinienfeld, und welcher Drainstrom gehört zu $V_o = V_{DS} = 5\\,V$?",
+      "back": "**Lastgerade**: $V_{DS} = V_{DD} - R_L \\cdot I_D$\n- Leerlauf: $I_D = 0$, also $V_{DS} = 9\\,V$\n- Kurzschluss: $V_{DS} = 0$, also $I_D = \\frac{9\\,V}{1{,}2\\,k\\Omega} = 7{,}5\\,mA$\n\n**Arbeitspunkt** bei $V_o = 5\\,V$:\n$$I_D = \\frac{V_{DD} - V_o}{R_L} = \\frac{4\\,V}{1{,}2\\,k\\Omega} \\approx 3{,}33\\,mA$$\n\nDas nötige $V_{GS}$ liest man an der Kennlinie ab, die die Lastgerade bei $V_{DS} = 5\\,V$ schneidet.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Exercise 11, S. 72"
+    },
+    {
+      "id": "ael-0099",
+      "front": "Wie sehen die Kennlinien einer **idealen Spannungsquelle** und einer **idealen Stromquelle** im $I$-$V$-Diagramm aus?",
+      "back": "- **Ideale Spannungsquelle** ($V_{DD}$): eine **senkrechte Linie** bei $V = V_{DD}$. Die Spannung bleibt konstant, egal welcher Strom fließt.\n- **Ideale Stromquelle**: eine **waagrechte Linie** bei $I = I_D$. Der Strom bleibt konstant, egal welche Spannung anliegt.\n\nEin MOSFET in Sättigung kommt der waagrechten Linie nahe, mit leichter Steigung durch $\\lambda$.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Exercise 11, S. 72"
+    },
+    {
+      "id": "ael-0100",
+      "front": "Wie kann man die Kanallängenmodulation $\\lambda$ grafisch aus dem Ausgangskennlinienfeld bestimmen?",
+      "back": "Im Sättigungsbereich gilt $I_D = I_{D0}(1 + \\lambda V_{DS})$. Die Kennlinie ist dort eine Gerade mit der Steigung $I_{D0} \\cdot \\lambda$.\n\n$$\\lambda = \\frac{\\Delta I_D / \\Delta V_{DS}}{I_{D0}}$$\n\n$I_{D0}$ ist der auf $V_{DS} = 0$ extrapolierte Strom. Gleichwertig: Die verlängerte Gerade schneidet die $V_{DS}$-Achse bei $-\\frac{1}{\\lambda}$.",
+      "topic": "NMOS Gleichungen & Kennlinien",
+      "source": "Skript Analog Electronics (Leitis), Exercise 11, S. 72"
+    },
+    {
+      "id": "ael-0101",
+      "front": "Was besagt die **Knotenregel** (Kirchhoff's Current Law, KCL)?",
+      "back": "Die Summe aller Ströme an einem Knoten ist null:\n\n$$\\Sigma I = 0$$",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.1, S. 98"
+    },
+    {
+      "id": "ael-0102",
+      "front": "Was besagt die **Maschenregel** (Kirchhoff's Voltage Law, KVL)?",
+      "back": "Die Summe aller Spannungen in einer geschlossenen Masche ist immer null:\n\n$$\\Sigma U = 0$$",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.2, S. 98"
+    },
+    {
+      "id": "ael-0103",
+      "front": "Was ist das **Thévenin-Ersatzschaltbild** (Ersatzspannungsquelle), und wozu dient es?",
+      "back": "Ein Netzwerk aus Spannungsquellen und Widerständen wird **aus Sicht der Last** zu\n- **einer Spannungsquelle** $V_{eq}$ und\n- **einem Innenwiderstand** $R_{eq}$ in Reihe\n\nzusammengefasst. Das vereinfacht die weiteren Berechnungen.",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.3, S. 99 (Notiz)"
+    },
+    {
+      "id": "ael-0104",
+      "front": "Was ist das **Norton-Ersatzschaltbild** (Ersatzstromquelle), und wie hängt es mit Thévenin zusammen?",
+      "back": "Eine **Stromquelle** $I_{eq}$ mit **parallelem Leitwert** $G_{eq}$. Damit lässt sich eine Spannungsquelle in eine äquivalente Stromquelle umwandeln und umgekehrt.\n\n- $R_{eq} = \\frac{1}{G_{eq}}$\n- $I_{eq} = \\frac{V_{eq}}{R_{eq}}$",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.4, S. 99 (Notiz)"
+    },
+    {
+      "id": "ael-0105",
+      "front": "Wie verhalten sich eine ideale **unabhängige Spannungsquelle** und eine ideale **unabhängige Stromquelle**?",
+      "back": "- **Spannungsquelle**: liefert eine **konstante Spannung** und beliebig hohen Strom. Der Strom hängt von der Last ab.\n- **Stromquelle**: liefert einen **konstanten Strom** in Pfeilrichtung des Symbols. Die Spannung hängt von der Last ab.",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.5.1, S. 100"
+    },
+    {
+      "id": "ael-0106",
+      "front": "Welche vier gesteuerten Quellen gibt es? Nenne jeweils Übertragungsparameter, Einheit und ein Beispielbauteil.",
+      "back": "- **VCVS** (spannungsgesteuerte Spannungsquelle): $A_v$, ohne Einheit, z. B. **OpAmp**\n- **CCVS** (stromgesteuerte Spannungsquelle): $r_m$ in $\\Omega$, $v_o = r_m \\cdot i_i$\n- **VCCS** (spannungsgesteuerte Stromquelle): $g_m$ in $1/\\Omega = S$ (Siemens), $i_d = g_m \\cdot v_{gs}$, z. B. **MOSFET**\n- **CCCS** (stromgesteuerte Stromquelle): $A_i$, ohne Einheit, z. B. **BJT**",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.5.2, S. 101 (Notiz)"
+    },
+    {
+      "id": "ael-0107",
+      "front": "Durch welche gesteuerte Quelle modelliert man einen **MOSFET** und durch welche einen **BJT**? Warum?",
+      "back": "- **MOSFET** → **VCCS** (spannungsgesteuerte Stromquelle): $I_D$ wird von $V_{GS}$ gesteuert, es fließt kein Gatestrom. Parameter $g_m$: $i_d = g_m \\cdot v_{gs}$.\n- **BJT** → **CCCS** (stromgesteuerte Stromquelle): $I_C$ wird vom Basisstrom gesteuert, $I_C = \\beta \\cdot I_B$.",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.5.2, S. 101; Kap. 9.6.1, S. 104"
+    },
+    {
+      "id": "ael-0108",
+      "front": "Was ist ein **Zweitor** (Two-Port Network, Vierpol), und wofür nutzt man es?",
+      "back": "- Ein Modell für **lineare, zeitinvariante Netzwerke**, verwendet zur **Verstärkeranalyse**\n- **4 Anschlüsse = 2 Tore** (Eingang und Ausgang), an jedem Tor sind Spannung und Strom definiert.\n- Es ist eine **Black Box**: Man braucht kein Detailwissen über die innere Schaltung. Beschreibbar durch R, C, L und gesteuerte Quellen.",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.6, S. 102 (Notiz)"
+    },
+    {
+      "id": "ael-0109",
+      "front": "Wie sind Eingangs- und Ausgangswiderstand eines Zweitors definiert?",
+      "back": "$$r_{in} = \\frac{v_1}{i_1} \\qquad r_{out} = \\frac{v_2}{i_2}$$\n\n- $v_1, i_1$: Spannung und Strom am Eingangstor\n- $v_2, i_2$: Spannung und Strom am Ausgangstor",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.6, S. 102 (Notiz)"
+    },
+    {
+      "id": "ael-0110",
+      "front": "Welche Schreibweise für Eingangswiderstand, Ausgangsleitwert und Transkonduktanz wird in der Vorlesung verwendet (statt $y_{11}$, $y_{22}$, $y_{21}$)?",
+      "back": "- $y_{11}$ ≙ Eingang: $r_{in} = \\frac{1}{g_{in}}$\n- $y_{22}$ ≙ Ausgangsleitwert: $g_o = \\frac{1}{r_o}$\n- $y_{21}$ ≙ Transkonduktanz: $g_m$\n\nLaut Notiz **diese Schreibweise verwenden** ($r_{in}$, $g_o$/$r_o$, $g_m$).",
+      "topic": "Grundlagen Verstärkerschaltungen",
+      "source": "Skript Analog Electronics (Leitis), Kap. 9.6.1, S. 104 (Notiz)"
+    },
+    {
+      "id": "ael-0111",
+      "front": "Warum muss jeder Verstärker einen **Arbeitspunkt** (Bias Point) haben, und wo sollte dieser liegen?",
+      "back": "Der Verstärker wird mit einer DC-Spannung **vorgespannt** (biased). Der gewählte Punkt heißt **Arbeitspunkt** (Quiescent Point, OP).\n\n- Er sollte im **linearen Bereich** der Übertragungskennlinie liegen.\n- Für eine **große Verstärkung** wählt man einen Punkt mit **großer Steigung**.",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Kap. 10.1, S. 105"
+    },
+    {
+      "id": "ael-0112",
+      "front": "Wie setzen sich Ein- und Ausgangssignal eines Verstärkers zusammen, und wie ist die Spannungsverstärkung $A_v$ definiert?",
+      "back": "Dem DC-Arbeitspunkt wird das AC-Signal überlagert:\n\n$$v_i = v_{i,DC} + v_{i,AC} \\qquad v_o = v_{o,DC} + v_{o,AC}$$\n\n$$A_v = \\frac{dv_o}{dv_i}$$\n\n$A_v$ ist die Steigung der Übertragungskennlinie im Arbeitspunkt. Deshalb hängt die Amplitude von $v_{o,AC}$ von der Wahl des Arbeitspunkts ab.",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Kap. 10.1, S. 105"
+    },
+    {
+      "id": "ael-0113",
+      "front": "Wodurch wird der Arbeitspunkt eines BJT bestimmt, und wie stellt man ihn ein?",
+      "back": "- Der Kollektorstrom wird durch **zwei Spannungen** ($V_{CE}$ und $V_{BE}$) und die Stromverstärkung $\\beta = I_C/I_B$ bestimmt.\n- Alternativ stellt man den Arbeitspunkt über einen **DC-Kollektorstrom** ein.\n- $I_C$ und $I_B$ werden normalerweise über **Widerstände** eingestellt. Der Arbeitspunkt ist dann der Schnittpunkt von Lastgerade und Kennlinie.",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Kap. 10.2, S. 106"
+    },
+    {
+      "id": "ael-0114",
+      "front": "Was zeigt das **Vierquadranten-Kennlinienfeld** eines NPN-BJT?",
+      "back": "Vier Kennlinien in einem Bild:\n\n- $I_C = f(V_{CE})$: Ausgangskennlinien\n- $I_C = f(I_B)$: Stromsteuerkennlinie\n- $I_B = f(V_{BE})$: Eingangskennlinie\n- $V_{CE} = f(V_{BE})$\n\nDer gewählte Arbeitspunkt bildet in allen vier Quadranten ein **Rechteck** mit vier 90°-Ecken.",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Kap. 10.2, S. 107"
+    },
+    {
+      "id": "ael-0115",
+      "front": "Welche **drei Design-Regeln** gelten bei der Arbeitspunktberechnung eines BJT, wenn nichts anderes angegeben ist?",
+      "back": "1. $V_{BE} = 0{,}7\\,V$\n2. $\\beta \\geq 100 \\;\\Rightarrow\\; I_C = I_E$\n3. $I_q \\geq 10\\, I_B \\;\\Rightarrow\\; I_{q1} = I_{q2} = I_q$ (der Querstrom im Basisspannungsteiler ist viel größer als $I_B$, der Teiler wird also kaum belastet)\n\nDiese „wichtigen Annahmen“ gehören in die Formelsammlung für die Klausur.",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Exercise 14, S. 109 (Notiz)"
+    },
+    {
+      "id": "ael-0116",
+      "front": "BJT-Arbeitspunkt (Stromeinstellung): $V_{CC} = 5\\,V$, $V_O = V_{CC}/2$, $I_C = 4{,}5\\,mA$. Berechne $R_C$.",
+      "back": "Ausgangsmasche: $0 = -V_{CC} + R_C \\cdot I_C + V_O$\n\n$$R_C = \\frac{V_{CC} - \\frac{V_{CC}}{2}}{I_C} = \\frac{5\\,V - 2{,}5\\,V}{4{,}5\\,mA} \\approx 555{,}6\\,\\Omega$$",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Example 9, S. 108 (Lösung)"
+    },
+    {
+      "id": "ael-0117",
+      "front": "Gleiche Schaltung ($V_{CC} = 5\\,V$, $I_C = 4{,}5\\,mA$, $\\beta = 450$), Basis über $R_B$ an $V_{CC}$. Berechne $I_B$ und $R_B$.",
+      "back": "1. $I_B = \\frac{I_C}{\\beta} = \\frac{4{,}5\\,mA}{450} = 10\\,\\mu A$\n2. Eingangsmasche: $0 = -V_{CC} + R_B \\cdot I_B + V_{BE}$\n\n$$R_B = \\frac{V_{CC} - V_{BE}}{I_B} = \\frac{5\\,V - 0{,}7\\,V}{10\\,\\mu A} = 430\\,k\\Omega$$",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Example 9, S. 108 (Lösung)"
+    },
+    {
+      "id": "ael-0118",
+      "front": "Warum darf man bei der Arbeitspunktberechnung nicht mit einem festen $\\beta$ für jeden Arbeitspunkt rechnen?",
+      "back": "$\\beta$ **schwankt stark** je nach gewähltem Arbeitspunkt (Kollektorstrom).\n\nBeispiel BC547C: $\\beta = 450$ gilt nur bei $I_C = 4{,}5\\,mA$, bei $I_C = 750\\,\\mu A$ ist $\\beta = 416$. Man braucht also immer das $\\beta$, das zum Arbeitspunkt gehört.",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Example 9, S. 108"
+    },
+    {
+      "id": "ael-0119",
+      "front": "BJT mit Spannungsteiler und $R_E$: $V_{CC} = 15\\,V$, $V_O = V_{CC}/2$, $I_C = 750\\,\\mu A$, $V_{RE} = 2{,}5\\,V$. Berechne $V_{CE}$, $R_C$ und $R_E$.",
+      "back": "1. $V_O = 7{,}5\\,V$, also $V_{CE} = V_O - V_{RE} = 5\\,V$\n2. Ausgangsmasche: $0 = -V_{CC} + R_C I_C + V_{CE} + V_{RE}$\n\n$$R_C = \\frac{15\\,V - 5\\,V - 2{,}5\\,V}{750\\,\\mu A} = 10\\,k\\Omega$$\n\n3. Mit $I_E \\approx I_C$ (weil $\\beta \\geq 100$):\n$$R_E = \\frac{V_{RE}}{I_E} = \\frac{2{,}5\\,V}{750\\,\\mu A} \\approx 3{,}3\\,k\\Omega$$",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Exercise 14, S. 109–110 (Lösung)"
+    },
+    {
+      "id": "ael-0120",
+      "front": "Wie vereinfacht man den Basisspannungsteiler ($R_1$, $R_2$) mit der Ersatzspannungsquelle, und welche Spannung $V_{EQ}$ braucht man bei $V_{RE} = 2{,}5\\,V$?",
+      "back": "Ersatzspannungsquelle des Teilers:\n$$R_{EQ} = R_1 \\parallel R_2 \\qquad V_{EQ} = V_{CC} \\cdot \\frac{R_2}{R_1 + R_2}$$\n\nEingangsmasche: $0 = -V_{EQ} + R_{EQ} \\cdot I_B + V_{BE} + V_{RE}$\n\n$R_{EQ} \\cdot I_B$ ist **vernachlässigbar**, weil $I_B$ sehr klein ist:\n$$V_{EQ} \\approx V_{BE} + V_{RE} = 0{,}7\\,V + 2{,}5\\,V = 3{,}2\\,V$$",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Exercise 14, S. 110 (Lösung)"
+    },
+    {
+      "id": "ael-0121",
+      "front": "Exercise 14 weiter: $V_{CC} = 15\\,V$, $V_{EQ} = V_{R2} = 3{,}2\\,V$, $I_C = 750\\,\\mu A$, $\\beta = 416$. Berechne $I_B$, $I_q$, $R_2$ und $R_1$.",
+      "back": "1. $I_B = \\frac{750\\,\\mu A}{416} \\approx 1{,}8\\,\\mu A \\approx 2\\,\\mu A$\n2. Regel $I_q \\geq 10\\,I_B$: $I_q = 10 \\cdot 2\\,\\mu A = 20\\,\\mu A$\n3. $R_2 = \\frac{V_{EQ}}{I_q} = \\frac{3{,}2\\,V}{20\\,\\mu A} = 160\\,k\\Omega$\n4. $R_1 = \\frac{V_{CC} - V_{EQ}}{I_q} = \\frac{15\\,V - 3{,}2\\,V}{20\\,\\mu A} = 590\\,k\\Omega$",
+      "topic": "Arbeitspunkt BJT",
+      "source": "Skript Analog Electronics (Leitis), Exercise 14, S. 110 (Lösung)"
     }
   ]
 }
