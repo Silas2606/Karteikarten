@@ -1331,6 +1331,377 @@
       "back": "Rückstellung > Zahlung → Ertrag für die Differenz:\n\n**Rückstellungen 10.000 an Bank 9.000, Erträge aus der Auflösung von Rückstellungen 1.000**\n\nG+V des Folgejahres: Ertrag 1.000 (Haben).",
       "topic": "Rückstellungen",
       "source": "REWE Vorlesung 6 (Lösung), Kap. 11"
+    },
+    {
+      "id": "erw-0191",
+      "front": "Was regelt das **milde Niederstwertprinzip** und für wen gilt es?",
+      "back": "Es regelt die **außerplanmäßigen Abschreibungen** für **abnutzbare und nicht abnutzbare Gegenstände des Anlagevermögens**.\n\nDie Vorschriften sind für **Einzelkaufleute und Personengesellschaften** dieselben wie für **Kapitalgesellschaften**.",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1"
+    },
+    {
+      "id": "erw-0192",
+      "front": "Warum ist das milde Niederstwertprinzip ein Unterprinzip des **Imparitätsprinzips**?",
+      "back": "Weil mögliche **Wertminderungen bereits im Zeitpunkt ihrer Verursachung** berücksichtigt werden – und nicht erst beim Abgang des Vermögensgegenstandes.\n\n→ Nicht realisierte **Verluste** werden ausgewiesen, nicht realisierte Gewinne nicht (ungleiche Behandlung = Imparität).",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1"
+    },
+    {
+      "id": "erw-0193",
+      "front": "Mildes Niederstwertprinzip: Was gilt bei einer **voraussichtlich vorübergehenden** Wertminderung im Anlagevermögen?",
+      "back": "- **Finanzanlagen**: **Abschreibungswahlrecht** – Ansatz zu Anschaffungskosten *oder* zum niedrigeren Wert nach außerplanmäßiger Abschreibung\n- **Sachanlagen**: **Abschreibungsverbot** – nur AK/HK abzüglich planmäßiger Abschreibungen dürfen angesetzt werden",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1"
+    },
+    {
+      "id": "erw-0194",
+      "front": "Mildes Niederstwertprinzip: Was gilt bei einer **voraussichtlich dauerhaften** Wertminderung im Anlagevermögen?",
+      "back": "Für **Finanzanlagen und Sachanlagen**: **Abschreibungspflicht**.\n\nDer Wert nach der außerplanmäßigen Abschreibung **muss** angesetzt werden.",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1"
+    },
+    {
+      "id": "erw-0195",
+      "front": "Was gilt, wenn der Grund für eine früher vorgenommene außerplanmäßige Abschreibung **wegfällt**?",
+      "back": "**Zuschreibungs- bzw. Wertaufholungsgebot**: Der höhere Wert **muss** angesetzt werden.\n\nObergrenze: **Anschaffungs-/Herstellungskosten abzüglich planmäßiger Abschreibungen** (fortgeführte AK/HK).",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1"
+    },
+    {
+      "id": "erw-0196",
+      "front": "Warum darf eine Zuschreibung höchstens bis zu den (fortgeführten) Anschaffungs- bzw. Herstellungskosten erfolgen?",
+      "back": "AK/HK bilden die **Obergrenze der Bewertung**.\n\n**Vorsichtsprinzip**: **Nicht realisierte Gewinne dürfen nicht ausgewiesen werden** (Realisationsprinzip). Eine Wertsteigerung über die AK hinaus wäre ein solcher unrealisierter Gewinn.",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 20 c)"
+    },
+    {
+      "id": "erw-0197",
+      "front": "Wie ermittelt man bei **abnutzbarem** Anlagevermögen die Wertobergrenze für eine Zuschreibung?",
+      "back": "Wert, der sich **ohne** die außerplanmäßige Abschreibung ergeben hätte:\n\n**AK/HK − planmäßige Abschreibungen bis zum Stichtag** (fortgeführte AK/HK)\n\nBsp. Aufgabe 22: 1.200.000 − 40.000 − 3 × 120.000 = **800.000**",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 21/22"
+    },
+    {
+      "id": "erw-0198",
+      "front": "Wie wirken außerplanmäßige Abschreibung und Zuschreibung auf den Erfolg?",
+      "back": "- **Außerplanmäßige Abschreibung** = **Aufwand** → mindert den Gewinn\n- **Zuschreibung** = **Ertragskonto** → erhöht den Gewinn",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 20"
+    },
+    {
+      "id": "erw-0199",
+      "front": "Aufgabe 20 a): Die Peter AG kauft in 01 ein Aktienpaket zur **langfristigen Anlage** für 150.000. Am 31.12.01 beträgt der Kurswert 120.000 (**voraussichtlich dauerhafte** Wertminderung). Wertansatz nach HGB?",
+      "back": "**Wertansatz: 120.000**\n\n- Finanzanlage, voraussichtlich dauerhafte Wertminderung → **Abschreibungspflicht**\n- außerplanmäßige Abschreibung **30.000**\n- **Niederstwertprinzip**: von zwei alternativen Werten am Stichtag den niedrigeren\n- **Vorsichtsprinzip**: nicht realisierte Verluste müssen ausgewiesen werden\n\nKonto Finanzanlagen 01: AB 150.000 | außerpl. Abschreibung 30.000, SB 120.000",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 20 a)"
+    },
+    {
+      "id": "erw-0200",
+      "front": "Aufgabe 20 b): Aktienpaket (AK 150.000), nach außerplanmäßiger Abschreibung mit 120.000 bilanziert. Am 31.12.02 ist der Kurs auf **140.000** gestiegen. Wertansatz?",
+      "back": "**Wertansatz: 140.000**\n\n- Grund der außerplanmäßigen Abschreibung ist **teilweise entfallen**\n- **Wertaufholungsgebot** → **Zuschreibung 20.000** (Ertragskonto)\n\nKonto Finanzanlagen 02: AB 120.000, Zuschreibung 20.000 | SB 140.000",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 20 b)"
+    },
+    {
+      "id": "erw-0201",
+      "front": "Aufgabe 20 c): Aktienpaket (AK 150.000), Buchwert 140.000. Am 31.12.03 beträgt der Kurswert **200.000**. Wertansatz?",
+      "back": "**Wertansatz: 150.000**\n\n- Grund der außerplanmäßigen Abschreibung ist **ganz entfallen** → Wertaufholungsgebot\n- **Zuschreibung nur 10.000** – bis zu den ursprünglichen **Anschaffungskosten** (Obergrenze)\n- **Vorsichtsprinzip**: nicht realisierte Gewinne (50.000) dürfen nicht ausgewiesen werden\n\nKonto Finanzanlagen 03: AB 140.000, Zuschreibung 10.000 | SB 150.000",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 20 c)"
+    },
+    {
+      "id": "erw-0202",
+      "front": "Aufgabe 21: Technische Anlage, AK 240.000, ND 6 Jahre, linear. Im 3. Jahr muss sie wegen geänderter Gesetze ausgesondert werden, im 5. Jahr kann sie anders verwendet werden. Abschreibungen und Buchwerte?",
+      "back": "Planmäßige AfA: 240.000 / 6 = 40.000\n\n1. Jahr 1: planm. 40.000 → BW **200.000**\n2. Jahr 2: planm. 40.000 → BW **160.000**\n3. Jahr 3: planm. 40.000 + **außerplanm. 120.000** (dauerhafte Wertminderung → Pflicht) → BW **0**\n4. Jahr 4: 0 → BW **0**\n5. Jahr 5: Grund entfallen → **Zuschreibung 80.000**, planm. 40.000 → BW **40.000**\n6. Jahr 6: planm. 40.000 → BW **0**",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 21"
+    },
+    {
+      "id": "erw-0203",
+      "front": "Aufgabe 21: Warum beträgt die Zuschreibung im 5. Jahr genau **80.000** (AK 240.000, ND 6 J., linear, Buchwert seit Jahr 3 = 0)?",
+      "back": "Zugeschrieben wird bis zu dem Wert, der sich **ohne** außerplanmäßige Abschreibung ergeben hätte (fortgeführte AK).\n\n- Wert zu Beginn von Jahr 5 bei planmäßiger AfA: 240.000 − 4 × 40.000 = **80.000**\n- danach planmäßige AfA 40.000 → Buchwert Ende Jahr 5 = 40.000 = 240.000 − 5 × 40.000 ✓",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 21"
+    },
+    {
+      "id": "erw-0204",
+      "front": "Wie wird nach einer außerplanmäßigen Abschreibung die **planmäßige Abschreibung** der Folgejahre berechnet?",
+      "back": "Der neue (niedrigere) Buchwert wird auf die **Restnutzungsdauer** verteilt:\n\n$$\\text{AfA p.a.} = \\frac{\\text{Buchwert nach außerpl. AfA}}{\\text{Restnutzungsdauer}}$$\n\nBsp. Aufgabe 22: 300.000 / 104 Monate × 12 = 34.616",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 22"
+    },
+    {
+      "id": "erw-0205",
+      "front": "Aufgabe 22: Technische Anlage, bestellt 1.5.10, geliefert 1.9.10, Inbetriebnahme 1.11.10, Kaufpreis 1.200.000 + USt (bezahlt 1.12.10), ND 10 Jahre, linear. Bilanzansatz zum **31.12.10**?",
+      "back": "Jahres-AfA: 1.200.000 / 10 = 120.000\nZeitanteilig (laut Lösung ab Lieferung, Sept.–Dez. = 4 Monate): 120.000 / 12 × 4 = **40.000**\n\nBilanzansatz: 1.200.000 − 40.000 = **1.160.000**\n\n(USt gehört nicht zu den AK – Vorsteuerabzug.)",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 22"
+    },
+    {
+      "id": "erw-0206",
+      "front": "Aufgabe 22: Buchwert der Anlage Anfang 2011 = 1.160.000 (planm. AfA 120.000 p. a.). Ende 2011 zeigt sich ein Konstruktionsfehler (nur 25 % Kapazität), Wert geschätzt auf **300.000**. Bilanzansatz zum **31.12.11**?",
+      "back": "- **Voraussichtlich dauerhafte Wertminderung** → **Abschreibungspflicht**\n- planmäßige Abschreibung **120.000** → 1.040.000\n- außerplanmäßige Abschreibung **740.000**\n\nBilanzansatz: **300.000**",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 22"
+    },
+    {
+      "id": "erw-0207",
+      "front": "Aufgabe 22: Anlage (ND 10 Jahre, Anschaffung Sept. 2010) steht am 31.12.11 nach außerplanmäßiger Abschreibung mit 300.000 zu Buche. Bilanzansatz zum **31.12.12**?",
+      "back": "Gesamte ND: 10 × 12 = 120 Monate\nRestnutzungsdauer: 120 − 4 − 12 = **104 Monate**\n\nAfA 2012: 300.000 / 104 × 12 = **34.616**\n\nBilanzansatz: 300.000 − 34.616 = **265.384**",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 22"
+    },
+    {
+      "id": "erw-0208",
+      "front": "Aufgabe 22: AK 1.200.000, ND 10 J., AfA 2010: 40.000. Nach außerpl. AfA Buchwert 31.12.12 = 265.384. Im Dezember 2013 wird die Anlage für 40.000 + USt repariert und ist ab 31.12.13 wieder voll einsatzfähig. Bilanzansatz zum **31.12.13**?",
+      "back": "- Grund der außerplanmäßigen Abschreibung ist **entfallen** → **Wertaufholungsgebot**, Zuschreibung\n- Obergrenze = fortgeführte AK: 1.200.000 − 40.000 − 3 × 120.000 = **800.000**\n\nBilanzansatz: **800.000**\n\n*(Ergänzt: Buchwert nach planm. AfA 2013: 265.384 − 34.616 = 230.768 → Zuschreibung 569.232. Die Reparatur ist Aufwand und erhöht den Wert nicht.)*",
+      "topic": "Bewertung des Anlagevermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1, Aufgabe 22"
+    },
+    {
+      "id": "erw-0209",
+      "front": "Welcher Grundsatz gilt generell für die Bewertung – und wann darf davon abgewichen werden?",
+      "back": "Grundsatz der **Einzelbewertung**.\n\nVoraussetzung: Die Gegenstände lassen sich **einzeln erfassen** und der Aufwand dafür bleibt **vertretbar**. Ist das nicht der Fall, dürfen für das Anlagevermögen **Bewertungsvereinfachungsverfahren** angewendet werden:\n- **Festbewertung**\n- **Gruppenbewertung**",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2"
+    },
+    {
+      "id": "erw-0210",
+      "front": "Was ist die **Festbewertung** (Festwert)?",
+      "back": "Vermögensgegenstände des **Sachanlagevermögens**, deren Bestand sich in **Größe, Wert und Zusammensetzung nur geringfügig ändert**, dürfen mit **gleichbleibender Menge und gleichbleibendem Wert** angesetzt werden.\n\n**Fiktion**: Den Abgängen und planmäßigen Abschreibungen stehen etwa **gleich hohe Zugänge** gegenüber.",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 a)"
+    },
+    {
+      "id": "erw-0211",
+      "front": "Welche Voraussetzungen müssen für eine **Festbewertung** erfüllt sein?",
+      "back": "1. Bestand ändert sich in Größe, Wert und Zusammensetzung **nur geringfügig**\n2. Gegenstände werden **regelmäßig ersetzt**\n3. Gesamtwert ist von **nachrangiger Bedeutung** (Auslegung: Festwert ≤ **5 % der Bilanzsumme**)\n4. **Alle drei Jahre** körperliche Bestandsaufnahme",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 a)"
+    },
+    {
+      "id": "erw-0212",
+      "front": "Nenne typische Beispiele für eine Festbewertung in der Praxis.",
+      "back": "- Gleisanlagen\n- Laboreinrichtungen\n- Werkzeuge\n- Bett- und Tischwäsche in Hotelbetrieben",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 a)"
+    },
+    {
+      "id": "erw-0213",
+      "front": "Was ist die **Gruppenbewertung** nach § 240 Abs. 4 HGB?",
+      "back": "**Gleichartige** oder **annähernd gleichwertige bewegliche** Vermögensgegenstände dürfen zu einer **Gruppe** zusammengefasst und mit einem **gewogenen Durchschnittswert** bewertet werden.\n\nBesondere Bedeutung im Steuerrecht: **geringwertige Wirtschaftsgüter (GWG)**.",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 b)"
+    },
+    {
+      "id": "erw-0214",
+      "front": "GWG – Alternative 1: Bis zu welchem Wert dürfen bewegliche, abnutzbare Anlagegegenstände **sofort als Aufwand** verrechnet werden?",
+      "back": "Bis **800 €** (AK/HK) → sofortige Verrechnung als **Aufwand** möglich.\n\nÜber 800 € → **Aktivierung** und Abschreibung über die voraussichtliche **Nutzungsdauer**.",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 b)"
+    },
+    {
+      "id": "erw-0215",
+      "front": "GWG – Alternative 2: Was ist der **Sammelposten** (Poolabschreibung)?",
+      "back": "- AK/HK **≤ 250 €** → komplett als **Aufwand**\n- AK/HK **> 250 € bis 1.000 €** → in einem **Sammelposten** zusammenfassen und **linear über 5 Jahre** abschreiben – **unabhängig von der tatsächlichen Nutzungsdauer**",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 b)"
+    },
+    {
+      "id": "erw-0216",
+      "front": "Welche Besonderheiten hat die **Poolabschreibung** (Sammelposten)?",
+      "back": "- **20 % im Erstjahr** – egal, wann im Geschäftsjahr angeschafft wurde (keine zeitanteilige AfA)\n- Scheidet ein Gegenstand durch **Veräußerung** aus oder tritt eine **außerplanmäßige Wertminderung** ein, **vermindert sich der Sammelposten nicht**\n- Abschreibung läuft planmäßig **bis zum Ende des 5. Jahres** weiter",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 b)"
+    },
+    {
+      "id": "erw-0217",
+      "front": "Poolabschreibung: Anschaffung 2020 von 300 Bürostühlen zu je 900 € und 200 Laptops zu je 1.000 €. Pool, AfA 2020 und Anfangsbestand 2021?",
+      "back": "Beide ≤ 1.000 € → Sammelposten\n\n- Bürostühle: 300 × 900 = 270.000\n- Laptops: 200 × 1.000 = 200.000\n- **Pool 2020 = 470.000**\n- AfA 2020: 470.000 / 5 = **94.000**\n- Anfangsbestand Pool 2020 im Jahr 2021: **376.000**\n- AfA 2021: wieder **94.000**",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 b)"
+    },
+    {
+      "id": "erw-0218",
+      "front": "Wie können bewegliche, abnutzbare Anlagegüter mit AK von **200 €, 600 €, 900 €** und **1.200 €** behandelt werden?",
+      "back": "- **200 €**: sofort Aufwand (≤ 250 € bzw. ≤ 800 €)\n- **600 €**: Alt. 1 sofort Aufwand (≤ 800 €) *oder* Alt. 2 Sammelposten\n- **900 €**: Alt. 1 aktivieren + AfA über ND (> 800 €) *oder* Alt. 2 Sammelposten (≤ 1.000 €)\n- **1.200 €**: aktivieren und über die Nutzungsdauer abschreiben",
+      "topic": "Bewertungsvereinfachungsverfahren",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.2 b)"
+    },
+    {
+      "id": "erw-0219",
+      "front": "Wer muss einen **Anlagenspiegel** erstellen und was zeigt er?",
+      "back": "**Kapitalgesellschaften** müssen die **Entwicklung der einzelnen Positionen des Anlagevermögens** in der Bilanz oder im Anhang gesondert ausweisen – zweckmäßigerweise mit einem Anlagenspiegel.",
+      "topic": "Anlagenspiegel",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.3"
+    },
+    {
+      "id": "erw-0220",
+      "front": "Welche Spalten hat der Anlagenspiegel (Vorlesung) und wie ergibt sich der Buchwert?",
+      "back": "Spalten: Historische AK (Anfang) | Zugänge | Abgänge | Kumulierte Abschreibungen | Buchwert\n\n**Buchwert = historische AK + Zugänge − Abgänge − kumulierte Abschreibungen**\n\nDie historischen AK des Folgejahres = hist. AK + Zugänge − Abgänge des Vorjahres.",
+      "topic": "Anlagenspiegel",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.3"
+    },
+    {
+      "id": "erw-0221",
+      "front": "Wie wird ein **Abgang** im Anlagenspiegel erfasst?",
+      "back": "- In der Spalte **Abgänge**: zu den **historischen Anschaffungskosten** des Gegenstands\n- In den **kumulierten Abschreibungen**: die **bis zum Abgang** auf diesen Gegenstand entfallenen Abschreibungen werden **abgezogen**\n\nBsp. Aufgabe 23: LKW AK 200.000, 3 Jahre × 20.000 → Abgang 200.000, kum. AfA −60.000",
+      "topic": "Anlagenspiegel",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.3, Aufgabe 23/24"
+    },
+    {
+      "id": "erw-0222",
+      "front": "Aufgabe 23 (Carlotta AG): LKW 1.1.01 für 200.000; 1.1.02 zwei LKW für je 300.000; Verkauf des ersten LKW am 31.12.03. ND 10 J., linear. Anlagenspiegel 01–05?",
+      "back": "Hist. AK | Zugang | Abgang | kum. AfA | Buchwert\n\n- **01**: 0 | 200.000 | 0 | 20.000 | **180.000**\n- **02**: 200.000 | 600.000 | 0 | 20.000 + 80.000 = 100.000 | **700.000**\n- **03**: 800.000 | 0 | 200.000 | 100.000 + 80.000 − 60.000 = 120.000 | **480.000**\n- **04**: 600.000 | 0 | 0 | 120.000 + 60.000 = 180.000 | **420.000**\n- **05**: 600.000 | 0 | 0 | 180.000 + 60.000 = 240.000 | **360.000**",
+      "topic": "Anlagenspiegel",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.3, Aufgabe 23"
+    },
+    {
+      "id": "erw-0223",
+      "front": "Aufgabe 23, Jahr 03: Hist. AK 800.000, kum. AfA Vorjahr 100.000. Der LKW von 01 (AK 200.000) wird am 31.12.03 verkauft. Wie berechnet man kumulierte AfA und Buchwert?",
+      "back": "- AfA 03 für alle drei LKW: 20.000 + 2 × 30.000 = **80.000**\n- Abzug der kum. AfA des verkauften LKW: 3 × 20.000 = **60.000**\n- kum. AfA: 100.000 + 80.000 − 60.000 = **120.000**\n\nBuchwert: 800.000 − 200.000 − 120.000 = **480.000**",
+      "topic": "Anlagenspiegel",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.3, Aufgabe 23"
+    },
+    {
+      "id": "erw-0224",
+      "front": "Aufgabe 24 (Adrian AG): TAM 1.1.02 für 120.000 (ND 6 J.); 1.1.03 weitere TAM für 300.000 (ND 10 J.); Verkauf der ersten TAM am 31.12.04. Linear. Anlagenspiegel 02–06?",
+      "back": "Hist. AK | Zugang | Abgang | kum. AfA | Buchwert\n\n- **02**: – | 120.000 | – | 20.000 | **100.000**\n- **03**: 120.000 | 300.000 | – | 20.000 + 50.000 = 70.000 | **350.000**\n- **04**: 420.000 | – | 120.000 | 70.000 + 50.000 − 60.000 = 60.000 | **240.000**\n- **05**: 300.000 | – | – | 60.000 + 30.000 = 90.000 | **210.000**\n- **06**: 300.000 | – | – | 90.000 + 30.000 = 120.000 | **180.000**",
+      "topic": "Anlagenspiegel",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.3, Aufgabe 24"
+    },
+    {
+      "id": "erw-0225",
+      "front": "Aufgabe 24, Jahr 04: Hist. AK 420.000 (TAM 1: 120.000, ND 6; TAM 2: 300.000, ND 10), kum. AfA Vorjahr 70.000. TAM 1 wird am 31.12.04 verkauft. Kumulierte AfA und Buchwert?",
+      "back": "- AfA 04: 20.000 (TAM 1) + 30.000 (TAM 2) = **50.000**\n- Abzug kum. AfA TAM 1: 3 × 20.000 = **60.000**\n- kum. AfA: 70.000 + 50.000 − 60.000 = **60.000**\n\nBuchwert: 420.000 − 120.000 − 60.000 = **240.000** (= TAM 2: 300.000 − 2 × 30.000)",
+      "topic": "Anlagenspiegel",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.3, Aufgabe 24"
+    },
+    {
+      "id": "erw-0226",
+      "front": "Warum gibt es für das Umlaufvermögen **keine planmäßigen Abschreibungen**?",
+      "back": "Das **Abschreibungsprinzip** ist für das Umlaufvermögen **nicht gestattet**, weil man davon ausgeht, dass das Umlaufvermögen dem Unternehmen **nicht dauerhaft** zur Verfügung steht.\n\nMöglich sind nur **außerplanmäßige** Abschreibungen.",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13"
+    },
+    {
+      "id": "erw-0227",
+      "front": "Was schreibt das **strenge Niederstwertprinzip** für das Umlaufvermögen vor?",
+      "back": "Bei **voraussichtlich dauerhafter** *und* bei **voraussichtlich vorübergehender** Wertminderung:\n- **Abschreibungspflicht**\n- **Wertaufholungsgebot** (bei Wegfall des Grundes)",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13"
+    },
+    {
+      "id": "erw-0228",
+      "front": "Abgrenzung: **mildes** vs. **strenges** Niederstwertprinzip – was gilt jeweils?",
+      "back": "**Mildes NWP (Anlagevermögen)**\n- dauerhafte Wertminderung: Pflicht (Sach- und Finanzanlagen)\n- vorübergehende Wertminderung: Finanzanlagen **Wahlrecht**, Sachanlagen **Verbot**\n\n**Strenges NWP (Umlaufvermögen)**\n- dauerhaft *und* vorübergehend: **Abschreibungspflicht**\n\nBeide: **Wertaufholungsgebot** bei Wegfall des Grundes.",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 12.1 / 13"
+    },
+    {
+      "id": "erw-0229",
+      "front": "Wie wird das **Niederstwertprinzip** bei der Bewertung des Vorratsbestands angewendet und wie wird es begründet?",
+      "back": "Von zwei alternativen Werten am Stichtag – **Anschaffungskosten des Schlussbestands** und **Marktwert** – wird der **niedrigere** angesetzt.\n\n- **Vorsichtsprinzip**: nicht realisierte Verluste müssen ausgewiesen werden\n- Liegt der Marktwert darunter → **außerplanmäßige Abschreibung**\n- Zweck: **Schutz externer Adressaten**",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 25"
+    },
+    {
+      "id": "erw-0230",
+      "front": "Wie funktioniert die **Durchschnittsbewertung** (gewogener Durchschnitt) des Endbestands?",
+      "back": "$$\\varnothing\\,\\text{AK je Einheit} = \\frac{\\sum (\\text{Menge} \\cdot \\text{AK je Einheit})\\ \\text{von AB und Zugängen}}{\\sum \\text{Mengen von AB und Zugängen}}$$\n\nAK des Schlussbestands = Menge SB × Ø-AK je Einheit\n\nDanach Vergleich mit dem Marktwert (Niederstwertprinzip).",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 25"
+    },
+    {
+      "id": "erw-0231",
+      "front": "Was bedeuten die Verbrauchsfolgeverfahren **LIFO** und **FIFO** – aus welchen Einheiten besteht jeweils der Schlussbestand?",
+      "back": "- **LIFO** (*Last in – first out*): die zuletzt gekauften Einheiten werden zuerst verbraucht → SB besteht aus den **ältesten** Einheiten (AB, frühe Zugänge)\n- **FIFO** (*First in – first out*): die zuerst gekauften Einheiten werden zuerst verbraucht → SB besteht aus den **jüngsten** Einheiten (letzte Zugänge)\n\nDanach: Vergleich mit Marktwert (Niederstwertprinzip).",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 25"
+    },
+    {
+      "id": "erw-0232",
+      "front": "Wann ist das **LIFO**-Verfahren nach HGB **nicht** zulässig – und welche Verfahren bleiben dann?",
+      "back": "Bei **verderblichen Waren** (z. B. Schweinefleisch in Aufgabe 27) ist LIFO nicht erlaubt.\n\nZulässig bleiben z. B. **Durchschnittsbewertung** und **FIFO**.",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 27"
+    },
+    {
+      "id": "erw-0233",
+      "front": "Welche Auswirkung haben LIFO und FIFO bei **steigenden Preisen** auf den Wert des Endbestands? (Aufgabe 25)",
+      "back": "Steigende Preise (45 → 50 → 55 → 58):\n- **LIFO**: SB zu alten, niedrigen Preisen → **niedrigste AK** (115.000)\n- **Durchschnitt**: dazwischen (128.525)\n- **FIFO**: SB zu neuen, hohen Preisen → **höchste AK** (142.000), hier durch NWP auf Marktwert 125.000 begrenzt",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 25"
+    },
+    {
+      "id": "erw-0234",
+      "front": "Aufgabe 25 a): Baby-Alpakawolle – AB 2.000 à 45; Zugänge 3.000 à 50, 2.000 à 55, 1.500 à 58; SB 2.500. Marktpreis 31.12.: 50. Bilanzansatz nach **Durchschnittsbewertung**?",
+      "back": "Ø-AK = (2.000 × 45 + 3.000 × 50 + 2.000 × 55 + 1.500 × 58) / 8.500\n= 437.000 / 8.500 = **51,41**\n\nAK SB: 2.500 × 51,41 = **128.525**\nMarktwert: 2.500 × 50 = **125.000**\n\nNiederstwertprinzip → **Bilanzansatz 125.000** (außerplanmäßige Abschreibung 3.525; Vorsichtsprinzip, Schutz externer Adressaten)",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 25 a)"
+    },
+    {
+      "id": "erw-0235",
+      "front": "Aufgabe 25 b): Baby-Alpakawolle – AB 2.000 à 45; Zugänge 3.000 à 50, 2.000 à 55, 1.500 à 58; SB 2.500; Marktpreis 50. Bilanzansatz nach **LIFO**?",
+      "back": "SB aus den ältesten Einheiten:\n2.000 × 45 + 500 × 50 = **115.000**\n\nMarktwert: 2.500 × 50 = 125.000\n\nNiederstwertprinzip → **Bilanzansatz 115.000**",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 25 b)"
+    },
+    {
+      "id": "erw-0236",
+      "front": "Aufgabe 25 b): Baby-Alpakawolle – AB 2.000 à 45; Zugänge 3.000 à 50, 2.000 à 55, 1.500 à 58; SB 2.500; Marktpreis 50. Bilanzansatz nach **FIFO**?",
+      "back": "SB aus den jüngsten Einheiten:\n1.500 × 58 + 1.000 × 55 = **142.000**\n\nMarktwert: 125.000\n\nNiederstwertprinzip → **Bilanzansatz 125.000**",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 25 b)"
+    },
+    {
+      "id": "erw-0237",
+      "front": "Aufgabe 26 a): Baumwolle – AB 500 à 5,00; Zugänge 4.000 à 5,30, 600 à 4,80, 2.300 à 4,60, 400 à 5,40, 600 à 5,10; SB 4.800. Marktpreis 5,20. Bilanzansatz nach **Durchschnittsbewertung**?",
+      "back": "Ø-AK = (500 × 5 + 4.000 × 5,30 + 600 × 4,80 + 2.300 × 4,60 + 400 × 5,40 + 600 × 5,10) / 8.400\n= 42.380 / 8.400 = **5,05**\n\nAK SB: 4.800 × 5,05 = **24.240**\nMarktwert: 4.800 × 5,20 = 24.960\n\n→ **Bilanzansatz 24.240** (AK niedriger)",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 26 a)"
+    },
+    {
+      "id": "erw-0238",
+      "front": "Aufgabe 26 b): Baumwolle – AB 500 à 5,00; Zugänge 4.000 à 5,30, 600 à 4,80, 2.300 à 4,60, 400 à 5,40, 600 à 5,10; SB 4.800; Marktpreis 5,20. Bilanzansatz nach **LIFO**?",
+      "back": "SB aus den ältesten Einheiten:\n500 × 5 + 4.000 × 5,30 + 300 × 4,80 = **25.140**\n\nMarktwert: 24.960\n\nNiederstwertprinzip → **Bilanzansatz 24.960**",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 26 b)"
+    },
+    {
+      "id": "erw-0239",
+      "front": "Aufgabe 26 b): Baumwolle – AB 500 à 5,00; Zugänge 4.000 à 5,30, 600 à 4,80, 2.300 à 4,60, 400 à 5,40, 600 à 5,10; SB 4.800; Marktpreis 5,20. Bilanzansatz nach **FIFO**?",
+      "back": "SB aus den jüngsten Einheiten (rückwärts):\n600 × 5,10 + 400 × 5,40 + 2.300 × 4,60 + 600 × 4,80 + 900 × 5,30 = **23.450**\n\nMarktwert: 24.960\n\n→ **Bilanzansatz 23.450** (AK niedriger)",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 26 b)"
+    },
+    {
+      "id": "erw-0240",
+      "front": "Aufgabe 27 a) (Bio-Wurst): Schweinefleisch AB 1.100 kg à 6,74; Zugänge 960 à 7,14, 900 à 7,45, 430 à 6,98; Abgänge 700, 1.280, 500 kg. Welche Verfahren sind zulässig und wie groß ist der Endbestand?",
+      "back": "Zulässig: **Durchschnittsbewertung** und **FIFO** – bei verderblichen Waren ist **LIFO nicht erlaubt**.\n\nSB = AB + Zugänge − Abgänge\n= 1.100 + 2.290 − 2.480 = **910 kg**",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 27 a)"
+    },
+    {
+      "id": "erw-0241",
+      "front": "Aufgabe 27 a): Schweinefleisch AB 1.100 kg à 6,74; Zugänge 960 à 7,14, 900 à 7,45, 430 à 6,98; SB 910 kg. AK des Endbestands nach **Durchschnittsbewertung**?",
+      "back": "Ø-AK = (1.100 × 6,74 + 960 × 7,14 + 900 × 7,45 + 430 × 6,98) / 3.390\n= 23.974,80 / 3.390 = **7,07**\n\nAK SB: 910 × 7,07 = **6.433,70**",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 27 a)"
+    },
+    {
+      "id": "erw-0242",
+      "front": "Aufgabe 27 a): Schweinefleisch – Zugänge (chronologisch) 960 à 7,14, 900 à 7,45, 430 à 6,98; SB 910 kg. AK des Endbestands nach **FIFO**?",
+      "back": "SB aus den jüngsten Zugängen:\n430 × 6,98 + 480 × 7,45 = **6.577,40**",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 27 a)"
+    },
+    {
+      "id": "erw-0243",
+      "front": "Aufgabe 27 b): SB 910 kg Schweinefleisch; AK nach Durchschnitt 6.433,70, nach FIFO 6.577,40. Marktpreis 31.12.: 7,18/kg. Bilanzansätze?",
+      "back": "Marktwert: 910 × 7,18 = **6.533,80**\n\n- **Durchschnitt**: AK 6.433,70 < Marktwert → **6.433,70**\n- **FIFO**: AK 6.577,40 > Marktwert → **6.533,80** (Niederstwertprinzip)",
+      "topic": "Bewertung des Umlaufvermögens",
+      "source": "REWE Vorlesung 7 (Lösung), Kap. 13, Aufgabe 27 b)"
     }
   ]
 }
